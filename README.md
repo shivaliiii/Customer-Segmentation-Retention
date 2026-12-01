@@ -1,7 +1,7 @@
 # Project 3: Customer Segmentation, Retention Modeling & Marketing Allocation
 
 Math 167R · Shivali Garg
-
+### 👉 [View the full interactive report](https://shivaliiii.github.io/Customer-Segmentation-Retention/project3_report.html)
 This project uses the dunnhumby **Complete Journey** data to answer three questions for a retailer: what kinds of customers it has, which ones will come back, and how to split a $1,000,000 marketing budget between them.
 
 - **Features:** Jan 1 – Sep 30, 2017, one row per household (2,446 households).
