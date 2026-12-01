@@ -1,0 +1,11 @@
+/* Bundled fonts (SIL Open Font License, see OFL-*.txt) so the report looks the
+   same on any machine and works offline. */
+@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; src: url("fonts/Inter_400Regular.ttf") format("truetype"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; src: url("fonts/Inter_500Medium.ttf") format("truetype"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; src: url("fonts/Inter_600SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-style: normal; src: url("fonts/Inter_700Bold.ttf") format("truetype"); }
+@font-face { font-family: "Fraunces"; font-weight: 400; font-style: normal; src: url("fonts/Fraunces_400Regular.ttf") format("truetype"); }
+@font-face { font-family: "Fraunces"; font-weight: 600; font-style: normal; src: url("fonts/Fraunces_600SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Fraunces"; font-weight: 700; font-style: normal; src: url("fonts/Fraunces_700Bold.ttf") format("truetype"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-style: normal; src: url("fonts/JetBrainsMono_400Regular.ttf") format("truetype"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-style: normal; src: url("fonts/JetBrainsMono_500Medium.ttf") format("truetype"); }

@@ -1,0 +1,2447 @@
+household_id,cluster,segment,at_risk
+1,1,Loyal core,FALSE
+10,4,Occasional drugstore-run shoppers,FALSE
+100,1,High-value drifting,TRUE
+1000,1,Loyal core,FALSE
+1001,1,Loyal core,FALSE
+1002,4,Occasional drugstore-run shoppers,FALSE
+1003,1,Loyal core,FALSE
+1004,3,Fuel & store-brand stop-ins,FALSE
+1005,1,Loyal core,FALSE
+1006,2,Deal-savvy fresh shoppers,FALSE
+1007,1,Loyal core,FALSE
+1008,3,Fuel & store-brand stop-ins,FALSE
+1009,2,Deal-savvy fresh shoppers,FALSE
+101,1,Loyal core,FALSE
+1010,3,Fuel & store-brand stop-ins,FALSE
+1011,1,Loyal core,FALSE
+1012,4,Occasional drugstore-run shoppers,FALSE
+1013,2,Deal-savvy fresh shoppers,FALSE
+1014,1,Loyal core,FALSE
+1015,1,Loyal core,FALSE
+1016,1,High-value drifting,TRUE
+1017,1,High-value drifting,TRUE
+1018,1,Loyal core,FALSE
+1019,2,Deal-savvy fresh shoppers,FALSE
+1020,1,Loyal core,FALSE
+1021,1,Loyal core,FALSE
+1022,2,Deal-savvy fresh shoppers,FALSE
+1023,1,Loyal core,FALSE
+1024,1,Loyal core,FALSE
+1025,1,Loyal core,FALSE
+1026,2,Deal-savvy fresh shoppers,FALSE
+1027,2,Deal-savvy fresh shoppers,FALSE
+1028,4,Occasional drugstore-run shoppers,FALSE
+1029,1,Loyal core,FALSE
+103,2,Deal-savvy fresh shoppers,FALSE
+1030,4,Occasional drugstore-run shoppers,FALSE
+1031,1,Loyal core,FALSE
+1032,1,Loyal core,FALSE
+1033,2,Deal-savvy fresh shoppers,FALSE
+1034,4,Occasional drugstore-run shoppers,FALSE
+1035,4,Occasional drugstore-run shoppers,FALSE
+1036,2,Deal-savvy fresh shoppers,FALSE
+1037,4,Occasional drugstore-run shoppers,FALSE
+1038,2,Deal-savvy fresh shoppers,FALSE
+1039,1,Loyal core,FALSE
+104,1,Loyal core,FALSE
+1040,1,Loyal core,FALSE
+1041,1,Loyal core,FALSE
+1042,1,Loyal core,FALSE
+1043,2,Deal-savvy fresh shoppers,FALSE
+1044,2,Deal-savvy fresh shoppers,FALSE
+1045,3,Fuel & store-brand stop-ins,FALSE
+1046,1,Loyal core,FALSE
+1047,2,Deal-savvy fresh shoppers,FALSE
+1048,1,Loyal core,FALSE
+1049,2,Deal-savvy fresh shoppers,FALSE
+105,1,High-value drifting,TRUE
+1050,1,Loyal core,FALSE
+1051,4,Occasional drugstore-run shoppers,FALSE
+1053,1,Loyal core,FALSE
+1054,4,Occasional drugstore-run shoppers,FALSE
+1055,2,Deal-savvy fresh shoppers,FALSE
+1056,1,Loyal core,FALSE
+1057,1,Loyal core,FALSE
+1058,1,Loyal core,FALSE
+1059,2,Deal-savvy fresh shoppers,FALSE
+106,3,Fuel & store-brand stop-ins,FALSE
+1060,1,Loyal core,FALSE
+1061,1,Loyal core,FALSE
+1062,2,Deal-savvy fresh shoppers,FALSE
+1063,4,Occasional drugstore-run shoppers,FALSE
+1064,1,High-value drifting,TRUE
+1065,1,Loyal core,FALSE
+1066,1,Loyal core,FALSE
+1067,1,Loyal core,FALSE
+1068,2,Deal-savvy fresh shoppers,FALSE
+1069,1,Loyal core,FALSE
+107,4,Occasional drugstore-run shoppers,FALSE
+1070,1,Loyal core,FALSE
+1071,1,Loyal core,FALSE
+1072,1,Loyal core,FALSE
+1073,1,Loyal core,FALSE
+1074,1,Loyal core,FALSE
+1075,2,Deal-savvy fresh shoppers,FALSE
+1076,2,Deal-savvy fresh shoppers,FALSE
+1077,4,Occasional drugstore-run shoppers,FALSE
+1078,1,Loyal core,FALSE
+1079,2,Deal-savvy fresh shoppers,FALSE
+108,1,High-value drifting,TRUE
+1080,1,Loyal core,FALSE
+1081,1,Loyal core,FALSE
+1082,1,Loyal core,FALSE
+1083,2,Deal-savvy fresh shoppers,FALSE
+1084,2,High-value drifting,TRUE
+1085,1,Loyal core,FALSE
+1086,2,Deal-savvy fresh shoppers,FALSE
+1087,1,High-value drifting,TRUE
+1088,2,Deal-savvy fresh shoppers,FALSE
+1089,4,Occasional drugstore-run shoppers,FALSE
+109,1,Loyal core,FALSE
+1090,4,Occasional drugstore-run shoppers,FALSE
+1091,1,Loyal core,FALSE
+1092,2,Deal-savvy fresh shoppers,FALSE
+1093,4,Occasional drugstore-run shoppers,FALSE
+1094,1,Loyal core,FALSE
+1095,4,Occasional drugstore-run shoppers,FALSE
+1096,4,Occasional drugstore-run shoppers,FALSE
+1097,1,Loyal core,FALSE
+1098,1,Loyal core,FALSE
+1099,4,Occasional drugstore-run shoppers,FALSE
+11,2,Deal-savvy fresh shoppers,FALSE
+110,1,Loyal core,FALSE
+1100,3,Fuel & store-brand stop-ins,FALSE
+1101,2,Deal-savvy fresh shoppers,FALSE
+1102,2,Deal-savvy fresh shoppers,FALSE
+1103,1,High-value drifting,TRUE
+1104,1,High-value drifting,TRUE
+1106,4,Occasional drugstore-run shoppers,FALSE
+1107,2,Deal-savvy fresh shoppers,FALSE
+1108,2,Deal-savvy fresh shoppers,FALSE
+1109,1,High-value drifting,TRUE
+111,2,Deal-savvy fresh shoppers,FALSE
+1110,1,Loyal core,FALSE
+1111,1,Loyal core,FALSE
+1112,1,Loyal core,FALSE
+1113,1,Loyal core,FALSE
+1114,2,Deal-savvy fresh shoppers,FALSE
+1115,3,Fuel & store-brand stop-ins,FALSE
+1116,2,Deal-savvy fresh shoppers,FALSE
+1117,1,Loyal core,FALSE
+1118,2,Deal-savvy fresh shoppers,FALSE
+1119,1,High-value drifting,TRUE
+112,3,Fuel & store-brand stop-ins,FALSE
+1120,1,Loyal core,FALSE
+1121,1,Loyal core,FALSE
+1122,2,Deal-savvy fresh shoppers,FALSE
+1123,1,High-value drifting,TRUE
+1124,1,Loyal core,FALSE
+1125,1,Loyal core,FALSE
+1126,2,Deal-savvy fresh shoppers,FALSE
+1127,1,Loyal core,FALSE
+1128,1,Loyal core,FALSE
+1129,4,Occasional drugstore-run shoppers,FALSE
+113,1,Loyal core,FALSE
+1130,1,Loyal core,FALSE
+1131,1,Loyal core,FALSE
+1132,2,Deal-savvy fresh shoppers,FALSE
+1133,4,Occasional drugstore-run shoppers,FALSE
+1134,1,Loyal core,FALSE
+1135,2,Deal-savvy fresh shoppers,FALSE
+1136,2,Deal-savvy fresh shoppers,FALSE
+1137,1,Loyal core,FALSE
+1138,1,Loyal core,FALSE
+1139,1,High-value drifting,TRUE
+114,1,Loyal core,FALSE
+1140,2,Deal-savvy fresh shoppers,FALSE
+1141,2,Deal-savvy fresh shoppers,FALSE
+1142,1,Loyal core,FALSE
+1143,2,Deal-savvy fresh shoppers,FALSE
+1144,3,Fuel & store-brand stop-ins,FALSE
+1145,1,High-value drifting,TRUE
+1146,1,Loyal core,FALSE
+1147,1,Loyal core,FALSE
+1148,3,Fuel & store-brand stop-ins,FALSE
+1149,2,Deal-savvy fresh shoppers,FALSE
+115,1,Loyal core,FALSE
+1150,2,Deal-savvy fresh shoppers,FALSE
+1151,1,Loyal core,FALSE
+1152,4,Occasional drugstore-run shoppers,FALSE
+1153,2,Deal-savvy fresh shoppers,FALSE
+1154,1,High-value drifting,TRUE
+1155,2,High-value drifting,TRUE
+1156,4,Occasional drugstore-run shoppers,FALSE
+1157,1,High-value drifting,TRUE
+1158,1,Loyal core,FALSE
+1159,1,Loyal core,FALSE
+116,2,Deal-savvy fresh shoppers,FALSE
+1160,1,Loyal core,FALSE
+1161,2,Deal-savvy fresh shoppers,FALSE
+1162,3,Fuel & store-brand stop-ins,FALSE
+1163,1,High-value drifting,TRUE
+1164,1,Loyal core,FALSE
+1165,2,Deal-savvy fresh shoppers,FALSE
+1166,1,Loyal core,FALSE
+1167,1,Loyal core,FALSE
+1168,4,Occasional drugstore-run shoppers,FALSE
+1169,1,Loyal core,FALSE
+117,1,Loyal core,FALSE
+1170,4,Occasional drugstore-run shoppers,FALSE
+1171,2,Deal-savvy fresh shoppers,FALSE
+1172,1,Loyal core,FALSE
+1173,4,Occasional drugstore-run shoppers,FALSE
+1174,1,Loyal core,FALSE
+1175,1,Loyal core,FALSE
+1177,2,Deal-savvy fresh shoppers,FALSE
+1178,1,Loyal core,FALSE
+1179,1,Loyal core,FALSE
+118,1,Loyal core,FALSE
+1180,1,Loyal core,FALSE
+1181,1,Loyal core,FALSE
+1182,2,Deal-savvy fresh shoppers,FALSE
+1185,2,Deal-savvy fresh shoppers,FALSE
+1186,1,Loyal core,FALSE
+1187,1,Loyal core,FALSE
+1188,1,Loyal core,FALSE
+1189,2,Deal-savvy fresh shoppers,FALSE
+119,1,Loyal core,FALSE
+1190,1,Loyal core,FALSE
+1191,1,Loyal core,FALSE
+1192,1,Loyal core,FALSE
+1193,2,Deal-savvy fresh shoppers,FALSE
+1194,2,Deal-savvy fresh shoppers,FALSE
+1195,2,Deal-savvy fresh shoppers,FALSE
+1196,4,Occasional drugstore-run shoppers,FALSE
+1197,1,Loyal core,FALSE
+1198,2,Deal-savvy fresh shoppers,FALSE
+12,2,Deal-savvy fresh shoppers,FALSE
+120,4,Occasional drugstore-run shoppers,FALSE
+1200,1,Loyal core,FALSE
+1201,2,Deal-savvy fresh shoppers,FALSE
+1202,4,Occasional drugstore-run shoppers,FALSE
+1203,1,Loyal core,FALSE
+1204,1,Loyal core,FALSE
+1205,1,Loyal core,FALSE
+1206,1,Loyal core,FALSE
+1207,2,Deal-savvy fresh shoppers,FALSE
+1208,2,Deal-savvy fresh shoppers,FALSE
+1209,4,Occasional drugstore-run shoppers,FALSE
+121,1,High-value drifting,TRUE
+1210,2,Deal-savvy fresh shoppers,FALSE
+1211,1,Loyal core,FALSE
+1212,4,Occasional drugstore-run shoppers,FALSE
+1213,4,Occasional drugstore-run shoppers,FALSE
+1214,4,Occasional drugstore-run shoppers,FALSE
+1215,2,Deal-savvy fresh shoppers,FALSE
+1216,1,Loyal core,FALSE
+1217,2,High-value drifting,TRUE
+1218,1,Loyal core,FALSE
+1219,4,Occasional drugstore-run shoppers,FALSE
+122,2,Deal-savvy fresh shoppers,FALSE
+1220,2,Deal-savvy fresh shoppers,FALSE
+1221,2,Deal-savvy fresh shoppers,FALSE
+1222,1,Loyal core,FALSE
+1223,2,Deal-savvy fresh shoppers,FALSE
+1224,2,Deal-savvy fresh shoppers,FALSE
+1225,1,Loyal core,FALSE
+1226,1,Loyal core,FALSE
+1227,1,Loyal core,FALSE
+1228,1,Loyal core,FALSE
+1229,1,Loyal core,FALSE
+123,1,Loyal core,FALSE
+1230,2,Deal-savvy fresh shoppers,FALSE
+1231,2,Deal-savvy fresh shoppers,FALSE
+1232,2,Deal-savvy fresh shoppers,FALSE
+1233,2,Deal-savvy fresh shoppers,FALSE
+1234,1,Loyal core,FALSE
+1235,4,Occasional drugstore-run shoppers,FALSE
+1236,1,Loyal core,FALSE
+1237,2,Deal-savvy fresh shoppers,FALSE
+1238,1,Loyal core,FALSE
+1239,2,Deal-savvy fresh shoppers,FALSE
+124,4,Occasional drugstore-run shoppers,FALSE
+1240,1,Loyal core,FALSE
+1241,1,Loyal core,FALSE
+1242,2,Deal-savvy fresh shoppers,FALSE
+1243,4,Occasional drugstore-run shoppers,FALSE
+1244,2,Deal-savvy fresh shoppers,FALSE
+1245,1,Loyal core,FALSE
+1246,1,Loyal core,FALSE
+1247,1,Loyal core,FALSE
+1248,1,High-value drifting,TRUE
+1249,2,Deal-savvy fresh shoppers,FALSE
+125,1,Loyal core,FALSE
+1250,2,Deal-savvy fresh shoppers,FALSE
+1251,2,Deal-savvy fresh shoppers,FALSE
+1252,2,Deal-savvy fresh shoppers,FALSE
+1254,2,Deal-savvy fresh shoppers,FALSE
+1255,2,Deal-savvy fresh shoppers,FALSE
+1256,1,Loyal core,FALSE
+1257,1,Loyal core,FALSE
+1258,1,Loyal core,FALSE
+1259,2,Deal-savvy fresh shoppers,FALSE
+126,2,Deal-savvy fresh shoppers,FALSE
+1260,1,Loyal core,FALSE
+1261,1,Loyal core,FALSE
+1262,2,Deal-savvy fresh shoppers,FALSE
+1263,1,High-value drifting,TRUE
+1264,1,Loyal core,FALSE
+1265,2,Deal-savvy fresh shoppers,FALSE
+1266,2,Deal-savvy fresh shoppers,FALSE
+1267,1,Loyal core,FALSE
+1268,1,Loyal core,FALSE
+1269,1,Loyal core,FALSE
+127,1,Loyal core,FALSE
+1270,1,Loyal core,FALSE
+1271,1,Loyal core,FALSE
+1272,1,Loyal core,FALSE
+1274,1,Loyal core,FALSE
+1275,4,Occasional drugstore-run shoppers,FALSE
+1276,4,Occasional drugstore-run shoppers,FALSE
+1277,1,High-value drifting,TRUE
+1278,2,Deal-savvy fresh shoppers,FALSE
+1279,1,Loyal core,FALSE
+128,4,Occasional drugstore-run shoppers,FALSE
+1280,4,Occasional drugstore-run shoppers,FALSE
+1281,3,Fuel & store-brand stop-ins,FALSE
+1282,1,Loyal core,FALSE
+1283,2,Deal-savvy fresh shoppers,FALSE
+1284,1,Loyal core,FALSE
+1285,1,Loyal core,FALSE
+1286,4,Occasional drugstore-run shoppers,FALSE
+1287,1,Loyal core,FALSE
+1288,2,Deal-savvy fresh shoppers,FALSE
+1289,1,Loyal core,FALSE
+129,2,Deal-savvy fresh shoppers,FALSE
+1290,2,Deal-savvy fresh shoppers,FALSE
+1291,1,Loyal core,FALSE
+1292,2,Deal-savvy fresh shoppers,FALSE
+1293,1,Loyal core,FALSE
+1294,1,High-value drifting,TRUE
+1295,1,Loyal core,FALSE
+1296,2,Deal-savvy fresh shoppers,FALSE
+1297,1,Loyal core,FALSE
+1298,1,Loyal core,FALSE
+1299,1,Loyal core,FALSE
+13,1,Loyal core,FALSE
+130,3,Fuel & store-brand stop-ins,FALSE
+1300,1,Loyal core,FALSE
+1301,4,Occasional drugstore-run shoppers,FALSE
+1302,4,Occasional drugstore-run shoppers,FALSE
+1303,1,Loyal core,FALSE
+1304,2,Deal-savvy fresh shoppers,FALSE
+1305,1,High-value drifting,TRUE
+1306,1,Loyal core,FALSE
+1307,1,Loyal core,FALSE
+1308,4,Occasional drugstore-run shoppers,FALSE
+1309,2,Deal-savvy fresh shoppers,FALSE
+131,1,Loyal core,FALSE
+1310,2,Deal-savvy fresh shoppers,FALSE
+1311,2,Deal-savvy fresh shoppers,FALSE
+1312,1,High-value drifting,TRUE
+1313,2,Deal-savvy fresh shoppers,FALSE
+1314,1,Loyal core,FALSE
+1315,2,Deal-savvy fresh shoppers,FALSE
+1316,1,Loyal core,FALSE
+1317,1,Loyal core,FALSE
+1318,1,Loyal core,FALSE
+1319,2,Deal-savvy fresh shoppers,FALSE
+132,1,High-value drifting,TRUE
+1320,2,Deal-savvy fresh shoppers,FALSE
+1321,2,Deal-savvy fresh shoppers,FALSE
+1322,2,Deal-savvy fresh shoppers,FALSE
+1323,2,Deal-savvy fresh shoppers,FALSE
+1324,2,Deal-savvy fresh shoppers,FALSE
+1325,1,Loyal core,FALSE
+1326,1,Loyal core,FALSE
+1327,2,Deal-savvy fresh shoppers,FALSE
+1328,1,Loyal core,FALSE
+1329,2,Deal-savvy fresh shoppers,FALSE
+133,1,High-value drifting,TRUE
+1330,1,Loyal core,FALSE
+1331,1,Loyal core,FALSE
+1332,1,Loyal core,FALSE
+1333,1,Loyal core,FALSE
+1334,2,Deal-savvy fresh shoppers,FALSE
+1335,2,Deal-savvy fresh shoppers,FALSE
+1336,1,Loyal core,FALSE
+1337,1,Loyal core,FALSE
+1338,1,Loyal core,FALSE
+1339,4,Occasional drugstore-run shoppers,FALSE
+134,1,Loyal core,FALSE
+1340,4,Occasional drugstore-run shoppers,FALSE
+1341,2,Deal-savvy fresh shoppers,FALSE
+1342,3,Fuel & store-brand stop-ins,FALSE
+1343,4,Occasional drugstore-run shoppers,FALSE
+1344,4,High-value drifting,TRUE
+1345,2,Deal-savvy fresh shoppers,FALSE
+1346,2,Deal-savvy fresh shoppers,FALSE
+1347,1,Loyal core,FALSE
+1348,2,Deal-savvy fresh shoppers,FALSE
+1349,1,Loyal core,FALSE
+135,2,Deal-savvy fresh shoppers,FALSE
+1350,2,Deal-savvy fresh shoppers,FALSE
+1351,2,Deal-savvy fresh shoppers,FALSE
+1352,1,Loyal core,FALSE
+1353,1,Loyal core,FALSE
+1354,1,Loyal core,FALSE
+1356,1,High-value drifting,TRUE
+1357,1,Loyal core,FALSE
+1358,2,Deal-savvy fresh shoppers,FALSE
+1359,2,Deal-savvy fresh shoppers,FALSE
+136,1,Loyal core,FALSE
+1360,2,Deal-savvy fresh shoppers,FALSE
+1361,4,Occasional drugstore-run shoppers,FALSE
+1362,4,Occasional drugstore-run shoppers,FALSE
+1363,1,Loyal core,FALSE
+1364,1,Loyal core,FALSE
+1365,2,Deal-savvy fresh shoppers,FALSE
+1366,1,Loyal core,FALSE
+1367,1,Loyal core,FALSE
+1368,2,High-value drifting,TRUE
+1369,1,Loyal core,FALSE
+137,2,Deal-savvy fresh shoppers,FALSE
+1370,1,Loyal core,FALSE
+1371,3,Fuel & store-brand stop-ins,FALSE
+1372,4,Occasional drugstore-run shoppers,FALSE
+1373,4,Occasional drugstore-run shoppers,FALSE
+1374,1,High-value drifting,TRUE
+1375,1,Loyal core,FALSE
+1376,1,Loyal core,FALSE
+1377,2,Deal-savvy fresh shoppers,FALSE
+1378,1,Loyal core,FALSE
+1379,1,Loyal core,FALSE
+138,1,Loyal core,FALSE
+1380,2,Deal-savvy fresh shoppers,FALSE
+1381,4,Occasional drugstore-run shoppers,FALSE
+1382,1,Loyal core,FALSE
+1383,4,Occasional drugstore-run shoppers,FALSE
+1384,2,Deal-savvy fresh shoppers,FALSE
+1385,1,Loyal core,FALSE
+1386,4,Occasional drugstore-run shoppers,FALSE
+1387,2,Deal-savvy fresh shoppers,FALSE
+1388,1,Loyal core,FALSE
+1389,4,Occasional drugstore-run shoppers,FALSE
+139,1,Loyal core,FALSE
+1390,1,Loyal core,FALSE
+1391,1,Loyal core,FALSE
+1392,2,High-value drifting,TRUE
+1393,1,Loyal core,FALSE
+1394,1,Loyal core,FALSE
+1395,2,Deal-savvy fresh shoppers,FALSE
+1396,1,Loyal core,FALSE
+1397,1,Loyal core,FALSE
+1398,2,Deal-savvy fresh shoppers,FALSE
+1399,2,Deal-savvy fresh shoppers,FALSE
+14,1,Loyal core,FALSE
+140,2,Deal-savvy fresh shoppers,FALSE
+1400,3,Fuel & store-brand stop-ins,FALSE
+1401,2,Deal-savvy fresh shoppers,FALSE
+1402,3,High-value drifting,TRUE
+1403,3,Fuel & store-brand stop-ins,FALSE
+1404,4,Occasional drugstore-run shoppers,FALSE
+1405,4,Occasional drugstore-run shoppers,FALSE
+1406,1,Loyal core,FALSE
+1407,2,Deal-savvy fresh shoppers,FALSE
+1408,2,Deal-savvy fresh shoppers,FALSE
+1409,1,Loyal core,FALSE
+141,2,Deal-savvy fresh shoppers,FALSE
+1410,2,Deal-savvy fresh shoppers,FALSE
+1411,2,Deal-savvy fresh shoppers,FALSE
+1412,1,Loyal core,FALSE
+1413,4,Occasional drugstore-run shoppers,FALSE
+1414,4,Occasional drugstore-run shoppers,FALSE
+1415,2,Deal-savvy fresh shoppers,FALSE
+1416,4,Occasional drugstore-run shoppers,FALSE
+1417,1,Loyal core,FALSE
+1418,4,Occasional drugstore-run shoppers,FALSE
+1419,1,Loyal core,FALSE
+142,1,Loyal core,FALSE
+1420,1,Loyal core,FALSE
+1421,1,Loyal core,FALSE
+1422,2,Deal-savvy fresh shoppers,FALSE
+1423,1,Loyal core,FALSE
+1424,2,Deal-savvy fresh shoppers,FALSE
+1425,1,Loyal core,FALSE
+1426,2,Deal-savvy fresh shoppers,FALSE
+1427,2,Deal-savvy fresh shoppers,FALSE
+1428,1,Loyal core,FALSE
+1429,2,Deal-savvy fresh shoppers,FALSE
+143,1,High-value drifting,TRUE
+1430,1,Loyal core,FALSE
+1431,1,Loyal core,FALSE
+1432,2,Deal-savvy fresh shoppers,FALSE
+1434,1,Loyal core,FALSE
+1435,2,Deal-savvy fresh shoppers,FALSE
+1436,4,Occasional drugstore-run shoppers,FALSE
+1437,1,High-value drifting,TRUE
+1438,1,High-value drifting,TRUE
+1439,2,Deal-savvy fresh shoppers,FALSE
+144,1,High-value drifting,TRUE
+1440,1,Loyal core,FALSE
+1441,4,Occasional drugstore-run shoppers,FALSE
+1442,2,Deal-savvy fresh shoppers,FALSE
+1443,4,Occasional drugstore-run shoppers,FALSE
+1444,2,Deal-savvy fresh shoppers,FALSE
+1445,1,Loyal core,FALSE
+1446,1,High-value drifting,TRUE
+1447,4,Occasional drugstore-run shoppers,FALSE
+1448,4,High-value drifting,TRUE
+1449,3,Fuel & store-brand stop-ins,FALSE
+145,4,Occasional drugstore-run shoppers,FALSE
+1450,3,Fuel & store-brand stop-ins,FALSE
+1451,1,Loyal core,FALSE
+1452,3,Fuel & store-brand stop-ins,FALSE
+1453,1,Loyal core,FALSE
+1454,1,Loyal core,FALSE
+1456,2,Deal-savvy fresh shoppers,FALSE
+1457,1,Loyal core,FALSE
+1458,1,Loyal core,FALSE
+1459,1,Loyal core,FALSE
+146,2,Deal-savvy fresh shoppers,FALSE
+1460,1,Loyal core,FALSE
+1461,1,Loyal core,FALSE
+1462,1,Loyal core,FALSE
+1463,3,Fuel & store-brand stop-ins,FALSE
+1464,2,Deal-savvy fresh shoppers,FALSE
+1465,2,Deal-savvy fresh shoppers,FALSE
+1466,2,Deal-savvy fresh shoppers,FALSE
+1467,1,Loyal core,FALSE
+1468,1,Loyal core,FALSE
+1469,2,Deal-savvy fresh shoppers,FALSE
+147,2,Deal-savvy fresh shoppers,FALSE
+1470,1,Loyal core,FALSE
+1471,3,Fuel & store-brand stop-ins,FALSE
+1472,4,Occasional drugstore-run shoppers,FALSE
+1473,1,Loyal core,FALSE
+1474,1,Loyal core,FALSE
+1475,1,Loyal core,FALSE
+1476,1,Loyal core,FALSE
+1477,2,Deal-savvy fresh shoppers,FALSE
+1478,2,Deal-savvy fresh shoppers,FALSE
+1479,1,Loyal core,FALSE
+148,4,Occasional drugstore-run shoppers,FALSE
+1480,2,Deal-savvy fresh shoppers,FALSE
+1481,1,Loyal core,FALSE
+1482,4,Occasional drugstore-run shoppers,FALSE
+1483,1,Loyal core,FALSE
+1484,1,Loyal core,FALSE
+1485,4,Occasional drugstore-run shoppers,FALSE
+1486,2,Deal-savvy fresh shoppers,FALSE
+1487,2,Deal-savvy fresh shoppers,FALSE
+1488,1,Loyal core,FALSE
+1489,1,Loyal core,FALSE
+149,1,Loyal core,FALSE
+1490,1,Loyal core,FALSE
+1491,1,Loyal core,FALSE
+1492,2,Deal-savvy fresh shoppers,FALSE
+1493,2,Deal-savvy fresh shoppers,FALSE
+1494,1,Loyal core,FALSE
+1495,1,Loyal core,FALSE
+1496,2,Deal-savvy fresh shoppers,FALSE
+1497,4,Occasional drugstore-run shoppers,FALSE
+1498,4,Occasional drugstore-run shoppers,FALSE
+1499,2,Deal-savvy fresh shoppers,FALSE
+15,2,Deal-savvy fresh shoppers,FALSE
+150,4,Occasional drugstore-run shoppers,FALSE
+1500,2,Deal-savvy fresh shoppers,FALSE
+1501,1,Loyal core,FALSE
+1502,4,Occasional drugstore-run shoppers,FALSE
+1503,4,Occasional drugstore-run shoppers,FALSE
+1505,1,Loyal core,FALSE
+1506,2,Deal-savvy fresh shoppers,FALSE
+1507,2,Deal-savvy fresh shoppers,FALSE
+1508,2,Deal-savvy fresh shoppers,FALSE
+1509,1,Loyal core,FALSE
+151,2,Deal-savvy fresh shoppers,FALSE
+1510,1,Loyal core,FALSE
+1511,1,Loyal core,FALSE
+1512,3,Fuel & store-brand stop-ins,FALSE
+1513,2,Deal-savvy fresh shoppers,FALSE
+1514,1,Loyal core,FALSE
+1515,1,High-value drifting,TRUE
+1516,4,Occasional drugstore-run shoppers,FALSE
+1517,1,Loyal core,FALSE
+1518,2,Deal-savvy fresh shoppers,FALSE
+1519,2,Deal-savvy fresh shoppers,FALSE
+152,4,Occasional drugstore-run shoppers,FALSE
+1520,3,Fuel & store-brand stop-ins,FALSE
+1521,2,Deal-savvy fresh shoppers,FALSE
+1522,1,Loyal core,FALSE
+1523,4,Occasional drugstore-run shoppers,FALSE
+1524,1,Loyal core,FALSE
+1525,2,Deal-savvy fresh shoppers,FALSE
+1526,1,Loyal core,FALSE
+1527,1,Loyal core,FALSE
+1528,1,Loyal core,FALSE
+1529,1,Loyal core,FALSE
+153,1,Loyal core,FALSE
+1530,2,Deal-savvy fresh shoppers,FALSE
+1531,2,Deal-savvy fresh shoppers,FALSE
+1532,4,Occasional drugstore-run shoppers,FALSE
+1533,4,Occasional drugstore-run shoppers,FALSE
+1534,1,Loyal core,FALSE
+1535,1,Loyal core,FALSE
+1536,1,Loyal core,FALSE
+1537,1,Loyal core,FALSE
+1538,2,Deal-savvy fresh shoppers,FALSE
+1539,4,Occasional drugstore-run shoppers,FALSE
+154,2,Deal-savvy fresh shoppers,FALSE
+1540,1,Loyal core,FALSE
+1541,1,Loyal core,FALSE
+1542,1,Loyal core,FALSE
+1543,2,Deal-savvy fresh shoppers,FALSE
+1544,2,Deal-savvy fresh shoppers,FALSE
+1545,1,Loyal core,FALSE
+1546,1,Loyal core,FALSE
+1547,3,Fuel & store-brand stop-ins,FALSE
+1548,2,Deal-savvy fresh shoppers,FALSE
+1549,1,Loyal core,FALSE
+155,2,Deal-savvy fresh shoppers,FALSE
+1550,2,Deal-savvy fresh shoppers,FALSE
+1552,4,Occasional drugstore-run shoppers,FALSE
+1553,3,Fuel & store-brand stop-ins,FALSE
+1554,2,Deal-savvy fresh shoppers,FALSE
+1555,1,Loyal core,FALSE
+1556,1,Loyal core,FALSE
+1557,1,Loyal core,FALSE
+1558,1,Loyal core,FALSE
+1559,2,High-value drifting,TRUE
+156,1,Loyal core,FALSE
+1560,2,Deal-savvy fresh shoppers,FALSE
+1562,2,Deal-savvy fresh shoppers,FALSE
+1563,1,Loyal core,FALSE
+1564,4,Occasional drugstore-run shoppers,FALSE
+1565,2,Deal-savvy fresh shoppers,FALSE
+1566,1,Loyal core,FALSE
+1567,1,Loyal core,FALSE
+1568,1,Loyal core,FALSE
+1569,2,Deal-savvy fresh shoppers,FALSE
+157,1,Loyal core,FALSE
+1570,2,Deal-savvy fresh shoppers,FALSE
+1571,4,Occasional drugstore-run shoppers,FALSE
+1572,1,Loyal core,FALSE
+1573,4,Occasional drugstore-run shoppers,FALSE
+1574,2,High-value drifting,TRUE
+1575,1,Loyal core,FALSE
+1576,2,Deal-savvy fresh shoppers,FALSE
+1577,1,High-value drifting,TRUE
+1578,1,High-value drifting,TRUE
+1579,1,Loyal core,FALSE
+158,4,Occasional drugstore-run shoppers,FALSE
+1580,1,Loyal core,FALSE
+1581,1,Loyal core,FALSE
+1582,4,Occasional drugstore-run shoppers,FALSE
+1583,2,Deal-savvy fresh shoppers,FALSE
+1584,1,Loyal core,FALSE
+1585,1,Loyal core,FALSE
+1586,4,Occasional drugstore-run shoppers,FALSE
+1587,2,Deal-savvy fresh shoppers,FALSE
+1588,1,Loyal core,FALSE
+1589,4,Occasional drugstore-run shoppers,FALSE
+159,1,Loyal core,FALSE
+1590,1,Loyal core,FALSE
+1591,1,Loyal core,FALSE
+1592,1,Loyal core,FALSE
+1593,2,Deal-savvy fresh shoppers,FALSE
+1594,1,Loyal core,FALSE
+1595,1,Loyal core,FALSE
+1596,1,Loyal core,FALSE
+1597,4,Occasional drugstore-run shoppers,FALSE
+1598,1,Loyal core,FALSE
+1599,1,Loyal core,FALSE
+16,2,Deal-savvy fresh shoppers,FALSE
+160,2,Deal-savvy fresh shoppers,FALSE
+1600,3,Fuel & store-brand stop-ins,FALSE
+1601,2,Deal-savvy fresh shoppers,FALSE
+1602,1,Loyal core,FALSE
+1603,2,Deal-savvy fresh shoppers,FALSE
+1604,4,Occasional drugstore-run shoppers,FALSE
+1605,2,Deal-savvy fresh shoppers,FALSE
+1606,2,Deal-savvy fresh shoppers,FALSE
+1607,2,Deal-savvy fresh shoppers,FALSE
+1608,4,Occasional drugstore-run shoppers,FALSE
+1609,1,Loyal core,FALSE
+161,1,Loyal core,FALSE
+1610,4,Occasional drugstore-run shoppers,FALSE
+1611,2,Deal-savvy fresh shoppers,FALSE
+1612,1,Loyal core,FALSE
+1613,1,Loyal core,FALSE
+1614,3,Fuel & store-brand stop-ins,FALSE
+1615,2,Deal-savvy fresh shoppers,FALSE
+1616,2,Deal-savvy fresh shoppers,FALSE
+1617,1,High-value drifting,TRUE
+1618,1,Loyal core,FALSE
+1619,1,Loyal core,FALSE
+162,1,Loyal core,FALSE
+1620,1,Loyal core,FALSE
+1621,1,Loyal core,FALSE
+1622,1,Loyal core,FALSE
+1623,1,Loyal core,FALSE
+1624,2,Deal-savvy fresh shoppers,FALSE
+1625,4,Occasional drugstore-run shoppers,FALSE
+1626,4,Occasional drugstore-run shoppers,FALSE
+1627,1,Loyal core,FALSE
+1629,4,Occasional drugstore-run shoppers,FALSE
+163,4,Occasional drugstore-run shoppers,FALSE
+1630,1,Loyal core,FALSE
+1631,1,Loyal core,FALSE
+1632,2,Deal-savvy fresh shoppers,FALSE
+1633,1,Loyal core,FALSE
+1634,1,High-value drifting,TRUE
+1635,2,Deal-savvy fresh shoppers,FALSE
+1637,2,Deal-savvy fresh shoppers,FALSE
+1638,2,Deal-savvy fresh shoppers,FALSE
+1639,1,Loyal core,FALSE
+164,1,Loyal core,FALSE
+1640,1,High-value drifting,TRUE
+1641,2,Deal-savvy fresh shoppers,FALSE
+1642,2,Deal-savvy fresh shoppers,FALSE
+1643,2,Deal-savvy fresh shoppers,FALSE
+1645,2,Deal-savvy fresh shoppers,FALSE
+1646,4,Occasional drugstore-run shoppers,FALSE
+1647,2,Deal-savvy fresh shoppers,FALSE
+1648,1,Loyal core,FALSE
+1649,2,Deal-savvy fresh shoppers,FALSE
+165,1,Loyal core,FALSE
+1650,1,Loyal core,FALSE
+1651,1,Loyal core,FALSE
+1652,4,Occasional drugstore-run shoppers,FALSE
+1653,1,Loyal core,FALSE
+1654,4,Occasional drugstore-run shoppers,FALSE
+1655,2,Deal-savvy fresh shoppers,FALSE
+1656,4,Occasional drugstore-run shoppers,FALSE
+1657,3,Fuel & store-brand stop-ins,FALSE
+1658,2,Deal-savvy fresh shoppers,FALSE
+1659,1,Loyal core,FALSE
+166,1,Loyal core,FALSE
+1660,2,Deal-savvy fresh shoppers,FALSE
+1661,2,Deal-savvy fresh shoppers,FALSE
+1662,1,Loyal core,FALSE
+1663,3,Fuel & store-brand stop-ins,FALSE
+1664,1,Loyal core,FALSE
+1665,2,Deal-savvy fresh shoppers,FALSE
+1666,2,Deal-savvy fresh shoppers,FALSE
+1667,2,Deal-savvy fresh shoppers,FALSE
+1668,1,Loyal core,FALSE
+1669,4,Occasional drugstore-run shoppers,FALSE
+167,4,Occasional drugstore-run shoppers,FALSE
+1670,4,Occasional drugstore-run shoppers,FALSE
+1671,4,Occasional drugstore-run shoppers,FALSE
+1672,2,Deal-savvy fresh shoppers,FALSE
+1673,1,High-value drifting,TRUE
+1674,2,Deal-savvy fresh shoppers,FALSE
+1675,1,Loyal core,FALSE
+1676,1,Loyal core,FALSE
+1677,1,Loyal core,FALSE
+1678,2,Deal-savvy fresh shoppers,FALSE
+168,2,Deal-savvy fresh shoppers,FALSE
+1680,1,Loyal core,FALSE
+1681,1,Loyal core,FALSE
+1682,4,Occasional drugstore-run shoppers,FALSE
+1683,4,Occasional drugstore-run shoppers,FALSE
+1684,2,Deal-savvy fresh shoppers,FALSE
+1685,2,Deal-savvy fresh shoppers,FALSE
+1686,2,Deal-savvy fresh shoppers,FALSE
+1687,1,Loyal core,FALSE
+1688,2,Deal-savvy fresh shoppers,FALSE
+1689,1,Loyal core,FALSE
+169,3,Fuel & store-brand stop-ins,FALSE
+1690,2,Deal-savvy fresh shoppers,FALSE
+1691,1,Loyal core,FALSE
+1692,1,Loyal core,FALSE
+1693,1,Loyal core,FALSE
+1694,1,Loyal core,FALSE
+1695,2,Deal-savvy fresh shoppers,FALSE
+1696,1,Loyal core,FALSE
+1697,2,Deal-savvy fresh shoppers,FALSE
+1698,2,Deal-savvy fresh shoppers,FALSE
+1699,2,Deal-savvy fresh shoppers,FALSE
+17,1,High-value drifting,TRUE
+170,1,Loyal core,FALSE
+1700,2,Deal-savvy fresh shoppers,FALSE
+1701,2,Deal-savvy fresh shoppers,FALSE
+1702,2,Deal-savvy fresh shoppers,FALSE
+1703,1,Loyal core,FALSE
+1704,2,Deal-savvy fresh shoppers,FALSE
+1705,1,Loyal core,FALSE
+1706,2,Deal-savvy fresh shoppers,FALSE
+1707,1,Loyal core,FALSE
+1708,1,High-value drifting,TRUE
+1709,1,Loyal core,FALSE
+171,4,Occasional drugstore-run shoppers,FALSE
+1710,1,Loyal core,FALSE
+1711,3,Fuel & store-brand stop-ins,FALSE
+1712,2,Deal-savvy fresh shoppers,FALSE
+1713,2,Deal-savvy fresh shoppers,FALSE
+1714,2,Deal-savvy fresh shoppers,FALSE
+1715,4,Occasional drugstore-run shoppers,FALSE
+1716,1,Loyal core,FALSE
+1717,2,Deal-savvy fresh shoppers,FALSE
+1718,2,Deal-savvy fresh shoppers,FALSE
+1719,2,Deal-savvy fresh shoppers,FALSE
+172,3,Fuel & store-brand stop-ins,FALSE
+1720,1,Loyal core,FALSE
+1721,2,Deal-savvy fresh shoppers,FALSE
+1722,1,Loyal core,FALSE
+1723,1,Loyal core,FALSE
+1724,1,Loyal core,FALSE
+1725,4,Occasional drugstore-run shoppers,FALSE
+1726,1,Loyal core,FALSE
+1728,4,Occasional drugstore-run shoppers,FALSE
+1729,1,Loyal core,FALSE
+173,4,Occasional drugstore-run shoppers,FALSE
+1730,3,Fuel & store-brand stop-ins,FALSE
+1731,2,Deal-savvy fresh shoppers,FALSE
+1732,1,Loyal core,FALSE
+1733,2,Deal-savvy fresh shoppers,FALSE
+1734,3,Fuel & store-brand stop-ins,FALSE
+1735,1,High-value drifting,TRUE
+1736,4,Occasional drugstore-run shoppers,FALSE
+1737,2,Deal-savvy fresh shoppers,FALSE
+1738,2,Deal-savvy fresh shoppers,FALSE
+1739,2,Deal-savvy fresh shoppers,FALSE
+174,2,Deal-savvy fresh shoppers,FALSE
+1740,1,Loyal core,FALSE
+1741,4,Occasional drugstore-run shoppers,FALSE
+1742,1,Loyal core,FALSE
+1743,3,Fuel & store-brand stop-ins,FALSE
+1744,4,Occasional drugstore-run shoppers,FALSE
+1745,2,High-value drifting,TRUE
+1746,4,Occasional drugstore-run shoppers,FALSE
+1747,2,High-value drifting,TRUE
+1748,1,Loyal core,FALSE
+1749,1,Loyal core,FALSE
+175,1,Loyal core,FALSE
+1750,2,Deal-savvy fresh shoppers,FALSE
+1751,1,Loyal core,FALSE
+1752,1,Loyal core,FALSE
+1753,1,Loyal core,FALSE
+1754,1,Loyal core,FALSE
+1755,4,Occasional drugstore-run shoppers,FALSE
+1756,1,High-value drifting,TRUE
+1757,2,Deal-savvy fresh shoppers,FALSE
+1758,1,Loyal core,FALSE
+1759,1,Loyal core,FALSE
+176,2,Deal-savvy fresh shoppers,FALSE
+1760,4,Occasional drugstore-run shoppers,FALSE
+1761,2,Deal-savvy fresh shoppers,FALSE
+1762,1,Loyal core,FALSE
+1763,1,Loyal core,FALSE
+1764,1,Loyal core,FALSE
+1765,1,Loyal core,FALSE
+1766,4,Occasional drugstore-run shoppers,FALSE
+1767,1,High-value drifting,TRUE
+1768,2,Deal-savvy fresh shoppers,FALSE
+1769,1,Loyal core,FALSE
+177,1,Loyal core,FALSE
+1770,1,High-value drifting,TRUE
+1771,4,Occasional drugstore-run shoppers,FALSE
+1772,1,Loyal core,FALSE
+1773,1,Loyal core,FALSE
+1774,1,Loyal core,FALSE
+1775,1,Loyal core,FALSE
+1776,1,Loyal core,FALSE
+1777,2,Deal-savvy fresh shoppers,FALSE
+1778,1,Loyal core,FALSE
+1779,1,Loyal core,FALSE
+178,4,Occasional drugstore-run shoppers,FALSE
+1780,4,Occasional drugstore-run shoppers,FALSE
+1781,1,Loyal core,FALSE
+1782,1,Loyal core,FALSE
+1783,1,Loyal core,FALSE
+1784,2,Deal-savvy fresh shoppers,FALSE
+1785,1,Loyal core,FALSE
+1786,3,Fuel & store-brand stop-ins,FALSE
+1787,2,Deal-savvy fresh shoppers,FALSE
+1788,1,Loyal core,FALSE
+1789,2,Deal-savvy fresh shoppers,FALSE
+179,2,Deal-savvy fresh shoppers,FALSE
+1790,1,Loyal core,FALSE
+1791,1,Loyal core,FALSE
+1793,1,Loyal core,FALSE
+1794,1,Loyal core,FALSE
+1795,1,Loyal core,FALSE
+1796,1,Loyal core,FALSE
+1797,1,Loyal core,FALSE
+1798,2,Deal-savvy fresh shoppers,FALSE
+1799,4,Occasional drugstore-run shoppers,FALSE
+18,1,Loyal core,FALSE
+180,2,Deal-savvy fresh shoppers,FALSE
+1800,3,Fuel & store-brand stop-ins,FALSE
+1801,4,Occasional drugstore-run shoppers,FALSE
+1802,1,Loyal core,FALSE
+1803,1,Loyal core,FALSE
+1804,1,Loyal core,FALSE
+1805,4,Occasional drugstore-run shoppers,FALSE
+1806,1,Loyal core,FALSE
+1807,1,High-value drifting,TRUE
+1808,1,High-value drifting,TRUE
+1809,2,Deal-savvy fresh shoppers,FALSE
+181,2,Deal-savvy fresh shoppers,FALSE
+1810,1,Loyal core,FALSE
+1811,2,Deal-savvy fresh shoppers,FALSE
+1812,1,Loyal core,FALSE
+1814,1,Loyal core,FALSE
+1815,1,Loyal core,FALSE
+1816,1,Loyal core,FALSE
+1817,2,Deal-savvy fresh shoppers,FALSE
+1818,4,Occasional drugstore-run shoppers,FALSE
+1819,2,Deal-savvy fresh shoppers,FALSE
+182,2,Deal-savvy fresh shoppers,FALSE
+1820,1,Loyal core,FALSE
+1821,1,Loyal core,FALSE
+1822,1,Loyal core,FALSE
+1823,1,Loyal core,FALSE
+1824,1,Loyal core,FALSE
+1825,1,Loyal core,FALSE
+1826,1,Loyal core,FALSE
+1827,2,Deal-savvy fresh shoppers,FALSE
+1828,4,Occasional drugstore-run shoppers,FALSE
+1829,1,Loyal core,FALSE
+183,4,Occasional drugstore-run shoppers,FALSE
+1831,1,Loyal core,FALSE
+1832,4,Occasional drugstore-run shoppers,FALSE
+1833,2,Deal-savvy fresh shoppers,FALSE
+1834,1,Loyal core,FALSE
+1835,1,Loyal core,FALSE
+1836,1,Loyal core,FALSE
+1837,1,Loyal core,FALSE
+1838,2,Deal-savvy fresh shoppers,FALSE
+1839,4,Occasional drugstore-run shoppers,FALSE
+184,1,Loyal core,FALSE
+1840,4,Occasional drugstore-run shoppers,FALSE
+1841,2,Deal-savvy fresh shoppers,FALSE
+1842,2,Deal-savvy fresh shoppers,FALSE
+1843,4,Occasional drugstore-run shoppers,FALSE
+1844,2,Deal-savvy fresh shoppers,FALSE
+1845,1,Loyal core,FALSE
+1846,2,Deal-savvy fresh shoppers,FALSE
+1847,1,Loyal core,FALSE
+1848,1,Loyal core,FALSE
+1849,1,High-value drifting,TRUE
+185,2,High-value drifting,TRUE
+1850,1,Loyal core,FALSE
+1851,2,Deal-savvy fresh shoppers,FALSE
+1852,1,High-value drifting,TRUE
+1853,4,Occasional drugstore-run shoppers,FALSE
+1854,1,Loyal core,FALSE
+1855,4,Occasional drugstore-run shoppers,FALSE
+1856,1,Loyal core,FALSE
+1857,1,High-value drifting,TRUE
+1858,1,Loyal core,FALSE
+1859,4,Occasional drugstore-run shoppers,FALSE
+186,4,Occasional drugstore-run shoppers,FALSE
+1860,2,Deal-savvy fresh shoppers,FALSE
+1861,1,Loyal core,FALSE
+1862,1,High-value drifting,TRUE
+1863,4,Occasional drugstore-run shoppers,FALSE
+1864,1,Loyal core,FALSE
+1865,1,Loyal core,FALSE
+1866,2,Deal-savvy fresh shoppers,FALSE
+1867,2,Deal-savvy fresh shoppers,FALSE
+1868,2,Deal-savvy fresh shoppers,FALSE
+1869,1,Loyal core,FALSE
+187,2,Deal-savvy fresh shoppers,FALSE
+1870,3,Fuel & store-brand stop-ins,FALSE
+1871,4,Occasional drugstore-run shoppers,FALSE
+1872,1,Loyal core,FALSE
+1873,1,Loyal core,FALSE
+1874,2,Deal-savvy fresh shoppers,FALSE
+1875,2,Deal-savvy fresh shoppers,FALSE
+1877,1,Loyal core,FALSE
+1878,2,Deal-savvy fresh shoppers,FALSE
+1879,1,Loyal core,FALSE
+188,2,High-value drifting,TRUE
+1880,2,Deal-savvy fresh shoppers,FALSE
+1881,1,Loyal core,FALSE
+1882,4,Occasional drugstore-run shoppers,FALSE
+1883,1,Loyal core,FALSE
+1884,4,Occasional drugstore-run shoppers,FALSE
+1885,3,Fuel & store-brand stop-ins,FALSE
+1886,4,Occasional drugstore-run shoppers,FALSE
+1887,2,Deal-savvy fresh shoppers,FALSE
+1888,4,Occasional drugstore-run shoppers,FALSE
+1889,1,Loyal core,FALSE
+189,2,Deal-savvy fresh shoppers,FALSE
+1890,2,Deal-savvy fresh shoppers,FALSE
+1891,2,Deal-savvy fresh shoppers,FALSE
+1892,1,Loyal core,FALSE
+1893,3,Fuel & store-brand stop-ins,FALSE
+1894,1,Loyal core,FALSE
+1895,2,Deal-savvy fresh shoppers,FALSE
+1896,1,Loyal core,FALSE
+1898,4,Occasional drugstore-run shoppers,FALSE
+1899,1,Loyal core,FALSE
+19,1,Loyal core,FALSE
+190,2,Deal-savvy fresh shoppers,FALSE
+1900,1,Loyal core,FALSE
+1901,1,Loyal core,FALSE
+1902,2,Deal-savvy fresh shoppers,FALSE
+1903,2,Deal-savvy fresh shoppers,FALSE
+1904,2,Deal-savvy fresh shoppers,FALSE
+1905,2,Deal-savvy fresh shoppers,FALSE
+1906,1,Loyal core,FALSE
+1907,1,High-value drifting,TRUE
+1908,2,Deal-savvy fresh shoppers,FALSE
+1909,4,Occasional drugstore-run shoppers,FALSE
+191,4,Occasional drugstore-run shoppers,FALSE
+1910,4,Occasional drugstore-run shoppers,FALSE
+1911,3,Fuel & store-brand stop-ins,FALSE
+1912,2,Deal-savvy fresh shoppers,FALSE
+1913,2,Deal-savvy fresh shoppers,FALSE
+1914,4,Occasional drugstore-run shoppers,FALSE
+1915,4,Occasional drugstore-run shoppers,FALSE
+1916,1,Loyal core,FALSE
+1917,1,Loyal core,FALSE
+1918,2,Deal-savvy fresh shoppers,FALSE
+1919,1,Loyal core,FALSE
+192,1,Loyal core,FALSE
+1920,4,Occasional drugstore-run shoppers,FALSE
+1921,2,Deal-savvy fresh shoppers,FALSE
+1922,1,Loyal core,FALSE
+1923,1,Loyal core,FALSE
+1924,1,Loyal core,FALSE
+1925,1,Loyal core,FALSE
+1926,2,Deal-savvy fresh shoppers,FALSE
+1927,1,Loyal core,FALSE
+1928,1,Loyal core,FALSE
+1929,1,Loyal core,FALSE
+193,3,Fuel & store-brand stop-ins,FALSE
+1930,1,Loyal core,FALSE
+1931,2,Deal-savvy fresh shoppers,FALSE
+1932,1,Loyal core,FALSE
+1933,1,Loyal core,FALSE
+1934,2,Deal-savvy fresh shoppers,FALSE
+1935,1,Loyal core,FALSE
+1936,1,Loyal core,FALSE
+1937,1,Loyal core,FALSE
+1938,2,Deal-savvy fresh shoppers,FALSE
+1939,1,Loyal core,FALSE
+194,2,Deal-savvy fresh shoppers,FALSE
+1940,1,Loyal core,FALSE
+1941,2,Deal-savvy fresh shoppers,FALSE
+1942,1,Loyal core,FALSE
+1943,1,High-value drifting,TRUE
+1944,1,Loyal core,FALSE
+1945,2,Deal-savvy fresh shoppers,FALSE
+1946,1,Loyal core,FALSE
+1947,1,Loyal core,FALSE
+1948,1,Loyal core,FALSE
+1949,1,Loyal core,FALSE
+195,1,Loyal core,FALSE
+1950,2,Deal-savvy fresh shoppers,FALSE
+1951,4,Occasional drugstore-run shoppers,FALSE
+1952,4,Occasional drugstore-run shoppers,FALSE
+1953,2,High-value drifting,TRUE
+1954,1,Loyal core,FALSE
+1955,1,Loyal core,FALSE
+1956,2,Deal-savvy fresh shoppers,FALSE
+1957,2,Deal-savvy fresh shoppers,FALSE
+1958,1,Loyal core,FALSE
+1959,1,Loyal core,FALSE
+196,1,Loyal core,FALSE
+1960,1,Loyal core,FALSE
+1961,4,Occasional drugstore-run shoppers,FALSE
+1962,1,Loyal core,FALSE
+1963,1,Loyal core,FALSE
+1964,1,Loyal core,FALSE
+1965,3,Fuel & store-brand stop-ins,FALSE
+1966,1,Loyal core,FALSE
+1967,1,Loyal core,FALSE
+1968,1,Loyal core,FALSE
+1969,1,Loyal core,FALSE
+197,1,Loyal core,FALSE
+1970,1,Loyal core,FALSE
+1971,1,Loyal core,FALSE
+1972,1,Loyal core,FALSE
+1973,4,Occasional drugstore-run shoppers,FALSE
+1974,1,High-value drifting,TRUE
+1975,1,Loyal core,FALSE
+1976,1,Loyal core,FALSE
+1977,4,Occasional drugstore-run shoppers,FALSE
+1978,1,Loyal core,FALSE
+1979,2,Deal-savvy fresh shoppers,FALSE
+198,1,Loyal core,FALSE
+1980,1,Loyal core,FALSE
+1981,2,Deal-savvy fresh shoppers,FALSE
+1982,1,High-value drifting,TRUE
+1983,4,Occasional drugstore-run shoppers,FALSE
+1985,1,Loyal core,FALSE
+1986,2,Deal-savvy fresh shoppers,FALSE
+1987,1,High-value drifting,TRUE
+1988,1,High-value drifting,TRUE
+1989,1,Loyal core,FALSE
+199,4,Occasional drugstore-run shoppers,FALSE
+1990,1,Loyal core,FALSE
+1991,3,Fuel & store-brand stop-ins,FALSE
+1992,4,Occasional drugstore-run shoppers,FALSE
+1993,1,Loyal core,FALSE
+1994,2,Deal-savvy fresh shoppers,FALSE
+1995,1,Loyal core,FALSE
+1996,1,Loyal core,FALSE
+1997,1,Loyal core,FALSE
+1998,1,Loyal core,FALSE
+1999,2,Deal-savvy fresh shoppers,FALSE
+2,1,Loyal core,FALSE
+20,1,Loyal core,FALSE
+200,4,Occasional drugstore-run shoppers,FALSE
+2000,4,Occasional drugstore-run shoppers,FALSE
+2001,3,Fuel & store-brand stop-ins,FALSE
+2002,2,Deal-savvy fresh shoppers,FALSE
+2003,1,Loyal core,FALSE
+2004,1,Loyal core,FALSE
+2005,2,Deal-savvy fresh shoppers,FALSE
+2006,1,Loyal core,FALSE
+2007,1,Loyal core,FALSE
+2008,1,Loyal core,FALSE
+2009,4,Occasional drugstore-run shoppers,FALSE
+201,2,Deal-savvy fresh shoppers,FALSE
+2011,2,Deal-savvy fresh shoppers,FALSE
+2012,1,Loyal core,FALSE
+2013,1,Loyal core,FALSE
+2014,2,Deal-savvy fresh shoppers,FALSE
+2015,1,Loyal core,FALSE
+2016,1,Loyal core,FALSE
+2017,1,Loyal core,FALSE
+2018,1,Loyal core,FALSE
+2019,1,Loyal core,FALSE
+202,4,Occasional drugstore-run shoppers,FALSE
+2020,1,Loyal core,FALSE
+2021,2,Deal-savvy fresh shoppers,FALSE
+2022,1,Loyal core,FALSE
+2023,4,Occasional drugstore-run shoppers,FALSE
+2024,1,High-value drifting,TRUE
+2025,3,Fuel & store-brand stop-ins,FALSE
+2026,2,Deal-savvy fresh shoppers,FALSE
+2027,1,Loyal core,FALSE
+2028,1,Loyal core,FALSE
+2029,2,Deal-savvy fresh shoppers,FALSE
+203,3,Fuel & store-brand stop-ins,FALSE
+2030,1,Loyal core,FALSE
+2031,2,Deal-savvy fresh shoppers,FALSE
+2032,2,Deal-savvy fresh shoppers,FALSE
+2033,1,Loyal core,FALSE
+2034,1,Loyal core,FALSE
+2035,2,Deal-savvy fresh shoppers,FALSE
+2036,1,High-value drifting,TRUE
+2037,2,Deal-savvy fresh shoppers,FALSE
+2038,2,Deal-savvy fresh shoppers,FALSE
+204,2,Deal-savvy fresh shoppers,FALSE
+2040,1,High-value drifting,TRUE
+2041,1,Loyal core,FALSE
+2042,1,High-value drifting,TRUE
+2043,1,Loyal core,FALSE
+2044,4,Occasional drugstore-run shoppers,FALSE
+2045,2,Deal-savvy fresh shoppers,FALSE
+2046,4,Occasional drugstore-run shoppers,FALSE
+2047,1,High-value drifting,TRUE
+2048,4,Occasional drugstore-run shoppers,FALSE
+2049,4,Occasional drugstore-run shoppers,FALSE
+205,1,Loyal core,FALSE
+2050,1,Loyal core,FALSE
+2051,4,Occasional drugstore-run shoppers,FALSE
+2052,4,Occasional drugstore-run shoppers,FALSE
+2053,1,Loyal core,FALSE
+2054,2,Deal-savvy fresh shoppers,FALSE
+2055,1,Loyal core,FALSE
+2056,1,Loyal core,FALSE
+2057,1,Loyal core,FALSE
+2058,1,Loyal core,FALSE
+2059,2,Deal-savvy fresh shoppers,FALSE
+2060,2,Deal-savvy fresh shoppers,FALSE
+2061,4,Occasional drugstore-run shoppers,FALSE
+2062,1,Loyal core,FALSE
+2063,2,Deal-savvy fresh shoppers,FALSE
+2064,1,Loyal core,FALSE
+2065,1,Loyal core,FALSE
+2066,1,Loyal core,FALSE
+2068,1,Loyal core,FALSE
+2069,2,Deal-savvy fresh shoppers,FALSE
+207,2,Deal-savvy fresh shoppers,FALSE
+2070,1,Loyal core,FALSE
+2071,1,Loyal core,FALSE
+2073,2,Deal-savvy fresh shoppers,FALSE
+2074,2,Deal-savvy fresh shoppers,FALSE
+2075,1,Loyal core,FALSE
+2076,1,High-value drifting,TRUE
+2077,2,Deal-savvy fresh shoppers,FALSE
+2078,3,Fuel & store-brand stop-ins,FALSE
+2079,1,High-value drifting,TRUE
+208,1,Loyal core,FALSE
+2080,1,Loyal core,FALSE
+2081,2,Deal-savvy fresh shoppers,FALSE
+2082,1,Loyal core,FALSE
+2083,1,Loyal core,FALSE
+2084,1,Loyal core,FALSE
+2085,1,Loyal core,FALSE
+2086,1,Loyal core,FALSE
+2087,1,Loyal core,FALSE
+2088,1,Loyal core,FALSE
+2089,3,Fuel & store-brand stop-ins,FALSE
+209,1,Loyal core,FALSE
+2090,2,Deal-savvy fresh shoppers,FALSE
+2091,2,Deal-savvy fresh shoppers,FALSE
+2092,3,Fuel & store-brand stop-ins,FALSE
+2093,3,Fuel & store-brand stop-ins,FALSE
+2094,2,Deal-savvy fresh shoppers,FALSE
+2095,1,Loyal core,FALSE
+2096,2,Deal-savvy fresh shoppers,FALSE
+2097,1,Loyal core,FALSE
+2098,1,Loyal core,FALSE
+2099,3,Fuel & store-brand stop-ins,FALSE
+21,2,Deal-savvy fresh shoppers,FALSE
+210,1,Loyal core,FALSE
+2100,1,Loyal core,FALSE
+2102,1,Loyal core,FALSE
+2103,2,Deal-savvy fresh shoppers,FALSE
+2104,2,Deal-savvy fresh shoppers,FALSE
+2105,4,Occasional drugstore-run shoppers,FALSE
+2106,2,Deal-savvy fresh shoppers,FALSE
+2107,1,Loyal core,FALSE
+2108,1,Loyal core,FALSE
+2109,1,Loyal core,FALSE
+211,1,Loyal core,FALSE
+2110,1,Loyal core,FALSE
+2111,1,Loyal core,FALSE
+2112,1,Loyal core,FALSE
+2113,1,Loyal core,FALSE
+2114,1,Loyal core,FALSE
+2115,1,Loyal core,FALSE
+2116,1,Loyal core,FALSE
+2117,2,Deal-savvy fresh shoppers,FALSE
+2118,2,Deal-savvy fresh shoppers,FALSE
+2119,1,Loyal core,FALSE
+212,1,Loyal core,FALSE
+2120,2,Deal-savvy fresh shoppers,FALSE
+2121,1,Loyal core,FALSE
+2122,4,Occasional drugstore-run shoppers,FALSE
+2123,1,Loyal core,FALSE
+2124,1,Loyal core,FALSE
+2125,1,Loyal core,FALSE
+2126,1,Loyal core,FALSE
+2127,2,High-value drifting,TRUE
+2128,4,Occasional drugstore-run shoppers,FALSE
+2129,1,Loyal core,FALSE
+213,4,Occasional drugstore-run shoppers,FALSE
+2130,1,Loyal core,FALSE
+2131,1,Loyal core,FALSE
+2132,2,Deal-savvy fresh shoppers,FALSE
+2133,1,Loyal core,FALSE
+2134,1,Loyal core,FALSE
+2135,2,Deal-savvy fresh shoppers,FALSE
+2136,2,Deal-savvy fresh shoppers,FALSE
+2137,1,Loyal core,FALSE
+2138,1,Loyal core,FALSE
+2139,1,Loyal core,FALSE
+214,1,Loyal core,FALSE
+2140,1,Loyal core,FALSE
+2141,1,Loyal core,FALSE
+2142,1,Loyal core,FALSE
+2143,2,Deal-savvy fresh shoppers,FALSE
+2144,1,Loyal core,FALSE
+2145,4,Occasional drugstore-run shoppers,FALSE
+2146,4,Occasional drugstore-run shoppers,FALSE
+2147,1,Loyal core,FALSE
+2148,2,Deal-savvy fresh shoppers,FALSE
+2149,1,Loyal core,FALSE
+215,1,Loyal core,FALSE
+2151,4,Occasional drugstore-run shoppers,FALSE
+2152,2,Deal-savvy fresh shoppers,FALSE
+2153,2,Deal-savvy fresh shoppers,FALSE
+2154,1,Loyal core,FALSE
+2155,2,Deal-savvy fresh shoppers,FALSE
+2156,1,Loyal core,FALSE
+2157,2,Deal-savvy fresh shoppers,FALSE
+2158,3,Fuel & store-brand stop-ins,FALSE
+2159,1,Loyal core,FALSE
+216,1,Loyal core,FALSE
+2160,2,Deal-savvy fresh shoppers,FALSE
+2161,3,Fuel & store-brand stop-ins,FALSE
+2162,1,Loyal core,FALSE
+2163,4,Occasional drugstore-run shoppers,FALSE
+2164,2,Deal-savvy fresh shoppers,FALSE
+2165,2,Deal-savvy fresh shoppers,FALSE
+2166,2,Deal-savvy fresh shoppers,FALSE
+2167,2,Deal-savvy fresh shoppers,FALSE
+2168,1,Loyal core,FALSE
+2169,2,Deal-savvy fresh shoppers,FALSE
+217,1,Loyal core,FALSE
+2170,1,Loyal core,FALSE
+2171,1,Loyal core,FALSE
+2172,1,Loyal core,FALSE
+2173,1,Loyal core,FALSE
+2174,2,Deal-savvy fresh shoppers,FALSE
+2175,4,Occasional drugstore-run shoppers,FALSE
+2176,1,High-value drifting,TRUE
+2178,1,High-value drifting,TRUE
+2179,4,Occasional drugstore-run shoppers,FALSE
+218,1,Loyal core,FALSE
+2180,2,Deal-savvy fresh shoppers,FALSE
+2181,1,Loyal core,FALSE
+2182,2,Deal-savvy fresh shoppers,FALSE
+2183,1,Loyal core,FALSE
+2184,1,Loyal core,FALSE
+2185,1,Loyal core,FALSE
+2186,1,Loyal core,FALSE
+2187,2,Deal-savvy fresh shoppers,FALSE
+2188,1,Loyal core,FALSE
+2189,3,Fuel & store-brand stop-ins,FALSE
+219,1,Loyal core,FALSE
+2190,1,Loyal core,FALSE
+2191,4,Occasional drugstore-run shoppers,FALSE
+2192,4,Occasional drugstore-run shoppers,FALSE
+2193,1,Loyal core,FALSE
+2194,1,Loyal core,FALSE
+2195,2,Deal-savvy fresh shoppers,FALSE
+2196,2,Deal-savvy fresh shoppers,FALSE
+2197,2,Deal-savvy fresh shoppers,FALSE
+2198,1,Loyal core,FALSE
+2199,1,Loyal core,FALSE
+22,1,Loyal core,FALSE
+220,1,Loyal core,FALSE
+2200,1,Loyal core,FALSE
+2202,4,Occasional drugstore-run shoppers,FALSE
+2203,1,Loyal core,FALSE
+2204,1,Loyal core,FALSE
+2205,2,Deal-savvy fresh shoppers,FALSE
+2206,2,Deal-savvy fresh shoppers,FALSE
+2207,1,Loyal core,FALSE
+2208,1,High-value drifting,TRUE
+2209,1,Loyal core,FALSE
+221,1,Loyal core,FALSE
+2210,1,Loyal core,FALSE
+2211,1,Loyal core,FALSE
+2212,4,Occasional drugstore-run shoppers,FALSE
+2213,4,Occasional drugstore-run shoppers,FALSE
+2214,4,Occasional drugstore-run shoppers,FALSE
+2215,2,Deal-savvy fresh shoppers,FALSE
+2216,2,Deal-savvy fresh shoppers,FALSE
+2217,1,Loyal core,FALSE
+2218,2,Deal-savvy fresh shoppers,FALSE
+2219,3,Fuel & store-brand stop-ins,FALSE
+222,1,Loyal core,FALSE
+2220,2,Deal-savvy fresh shoppers,FALSE
+2221,1,Loyal core,FALSE
+2222,1,Loyal core,FALSE
+2223,4,Occasional drugstore-run shoppers,FALSE
+2224,1,Loyal core,FALSE
+2225,1,Loyal core,FALSE
+2226,1,Loyal core,FALSE
+2227,1,Loyal core,FALSE
+2228,1,High-value drifting,TRUE
+2229,4,Occasional drugstore-run shoppers,FALSE
+223,1,Loyal core,FALSE
+2230,4,Occasional drugstore-run shoppers,FALSE
+2231,1,Loyal core,FALSE
+2232,2,Deal-savvy fresh shoppers,FALSE
+2233,1,Loyal core,FALSE
+2234,1,Loyal core,FALSE
+2235,1,Loyal core,FALSE
+2236,1,High-value drifting,TRUE
+2237,1,Loyal core,FALSE
+2238,1,Loyal core,FALSE
+2239,2,High-value drifting,TRUE
+224,2,Deal-savvy fresh shoppers,FALSE
+2240,1,Loyal core,FALSE
+2241,2,Deal-savvy fresh shoppers,FALSE
+2242,2,Deal-savvy fresh shoppers,FALSE
+2243,1,Loyal core,FALSE
+2244,1,Loyal core,FALSE
+2245,1,Loyal core,FALSE
+2246,2,Deal-savvy fresh shoppers,FALSE
+2247,1,Loyal core,FALSE
+2248,4,Occasional drugstore-run shoppers,FALSE
+2249,2,Deal-savvy fresh shoppers,FALSE
+225,4,Occasional drugstore-run shoppers,FALSE
+2250,2,High-value drifting,TRUE
+2251,2,Deal-savvy fresh shoppers,FALSE
+2252,1,Loyal core,FALSE
+2253,4,Occasional drugstore-run shoppers,FALSE
+2254,1,Loyal core,FALSE
+2255,4,Occasional drugstore-run shoppers,FALSE
+2256,1,Loyal core,FALSE
+2257,4,Occasional drugstore-run shoppers,FALSE
+2258,2,Deal-savvy fresh shoppers,FALSE
+226,2,Deal-savvy fresh shoppers,FALSE
+2260,1,Loyal core,FALSE
+2261,1,Loyal core,FALSE
+2262,2,Deal-savvy fresh shoppers,FALSE
+2263,1,Loyal core,FALSE
+2264,1,Loyal core,FALSE
+2266,1,Loyal core,FALSE
+2267,2,Deal-savvy fresh shoppers,FALSE
+2268,2,Deal-savvy fresh shoppers,FALSE
+2269,2,Deal-savvy fresh shoppers,FALSE
+227,2,Deal-savvy fresh shoppers,FALSE
+2270,1,Loyal core,FALSE
+2271,2,Deal-savvy fresh shoppers,FALSE
+2272,1,Loyal core,FALSE
+2273,4,Occasional drugstore-run shoppers,FALSE
+2274,1,High-value drifting,TRUE
+2275,1,Loyal core,FALSE
+2276,2,Deal-savvy fresh shoppers,FALSE
+2277,1,High-value drifting,TRUE
+2278,4,Occasional drugstore-run shoppers,FALSE
+2279,2,Deal-savvy fresh shoppers,FALSE
+228,4,Occasional drugstore-run shoppers,FALSE
+2280,1,Loyal core,FALSE
+2281,1,Loyal core,FALSE
+2282,2,Deal-savvy fresh shoppers,FALSE
+2283,4,Occasional drugstore-run shoppers,FALSE
+2284,1,Loyal core,FALSE
+2285,1,Loyal core,FALSE
+2286,4,Occasional drugstore-run shoppers,FALSE
+2287,2,Deal-savvy fresh shoppers,FALSE
+2288,2,Deal-savvy fresh shoppers,FALSE
+2289,1,Loyal core,FALSE
+229,2,Deal-savvy fresh shoppers,FALSE
+2290,4,Occasional drugstore-run shoppers,FALSE
+2291,4,Occasional drugstore-run shoppers,FALSE
+2292,3,Fuel & store-brand stop-ins,FALSE
+2293,4,High-value drifting,TRUE
+2294,1,Loyal core,FALSE
+2295,1,Loyal core,FALSE
+2296,1,Loyal core,FALSE
+2297,2,Deal-savvy fresh shoppers,FALSE
+2298,1,Loyal core,FALSE
+2299,1,Loyal core,FALSE
+23,1,Loyal core,FALSE
+230,1,Loyal core,FALSE
+2300,1,Loyal core,FALSE
+2301,1,High-value drifting,TRUE
+2302,2,Deal-savvy fresh shoppers,FALSE
+2303,2,High-value drifting,TRUE
+2304,4,Occasional drugstore-run shoppers,FALSE
+2305,1,Loyal core,FALSE
+2306,4,Occasional drugstore-run shoppers,FALSE
+2307,1,High-value drifting,TRUE
+2308,2,Deal-savvy fresh shoppers,FALSE
+2309,2,Deal-savvy fresh shoppers,FALSE
+231,4,Occasional drugstore-run shoppers,FALSE
+2310,2,Deal-savvy fresh shoppers,FALSE
+2311,2,High-value drifting,TRUE
+2312,1,Loyal core,FALSE
+2313,4,Occasional drugstore-run shoppers,FALSE
+2314,1,Loyal core,FALSE
+2316,4,Occasional drugstore-run shoppers,FALSE
+2317,1,Loyal core,FALSE
+2318,1,High-value drifting,TRUE
+2319,2,Deal-savvy fresh shoppers,FALSE
+232,1,Loyal core,FALSE
+2320,2,Deal-savvy fresh shoppers,FALSE
+2321,4,Occasional drugstore-run shoppers,FALSE
+2322,1,Loyal core,FALSE
+2323,3,Fuel & store-brand stop-ins,FALSE
+2324,1,Loyal core,FALSE
+2326,2,Deal-savvy fresh shoppers,FALSE
+2327,2,Deal-savvy fresh shoppers,FALSE
+2328,1,High-value drifting,TRUE
+2329,1,High-value drifting,TRUE
+233,4,Occasional drugstore-run shoppers,FALSE
+2330,1,Loyal core,FALSE
+2331,1,Loyal core,FALSE
+2332,3,Fuel & store-brand stop-ins,FALSE
+2333,2,Deal-savvy fresh shoppers,FALSE
+2334,1,Loyal core,FALSE
+2335,1,Loyal core,FALSE
+2336,1,Loyal core,FALSE
+2337,1,Loyal core,FALSE
+2338,1,Loyal core,FALSE
+234,4,Occasional drugstore-run shoppers,FALSE
+2340,1,Loyal core,FALSE
+2341,1,Loyal core,FALSE
+2342,3,Fuel & store-brand stop-ins,FALSE
+2343,1,Loyal core,FALSE
+2344,1,High-value drifting,TRUE
+2345,1,High-value drifting,TRUE
+2346,2,Deal-savvy fresh shoppers,FALSE
+2347,1,Loyal core,FALSE
+2349,1,Loyal core,FALSE
+235,1,Loyal core,FALSE
+2350,2,Deal-savvy fresh shoppers,FALSE
+2351,1,Loyal core,FALSE
+2352,2,Deal-savvy fresh shoppers,FALSE
+2353,2,Deal-savvy fresh shoppers,FALSE
+2354,1,Loyal core,FALSE
+2355,4,Occasional drugstore-run shoppers,FALSE
+2356,2,Deal-savvy fresh shoppers,FALSE
+2357,3,Fuel & store-brand stop-ins,FALSE
+2358,2,Deal-savvy fresh shoppers,FALSE
+2359,1,Loyal core,FALSE
+236,2,Deal-savvy fresh shoppers,FALSE
+2360,1,Loyal core,FALSE
+2361,1,High-value drifting,TRUE
+2362,2,Deal-savvy fresh shoppers,FALSE
+2363,2,Deal-savvy fresh shoppers,FALSE
+2364,1,Loyal core,FALSE
+2366,1,Loyal core,FALSE
+2367,1,High-value drifting,TRUE
+2368,2,Deal-savvy fresh shoppers,FALSE
+2369,1,Loyal core,FALSE
+237,2,Deal-savvy fresh shoppers,FALSE
+2370,1,Loyal core,FALSE
+2371,1,Loyal core,FALSE
+2372,1,Loyal core,FALSE
+2373,1,Loyal core,FALSE
+2374,1,Loyal core,FALSE
+2375,1,Loyal core,FALSE
+2376,1,Loyal core,FALSE
+2377,2,Deal-savvy fresh shoppers,FALSE
+2378,1,Loyal core,FALSE
+2379,2,Deal-savvy fresh shoppers,FALSE
+238,4,Occasional drugstore-run shoppers,FALSE
+2380,1,Loyal core,FALSE
+2381,1,Loyal core,FALSE
+2382,2,Deal-savvy fresh shoppers,FALSE
+2383,2,Deal-savvy fresh shoppers,FALSE
+2384,2,Deal-savvy fresh shoppers,FALSE
+2385,1,High-value drifting,TRUE
+2386,2,Deal-savvy fresh shoppers,FALSE
+2387,2,Deal-savvy fresh shoppers,FALSE
+2388,1,Loyal core,FALSE
+2389,2,Deal-savvy fresh shoppers,FALSE
+239,1,Loyal core,FALSE
+2390,4,Occasional drugstore-run shoppers,FALSE
+2391,2,Deal-savvy fresh shoppers,FALSE
+2392,2,Deal-savvy fresh shoppers,FALSE
+2393,1,Loyal core,FALSE
+2394,3,Fuel & store-brand stop-ins,FALSE
+2395,1,Loyal core,FALSE
+2396,2,Deal-savvy fresh shoppers,FALSE
+2397,4,Occasional drugstore-run shoppers,FALSE
+2398,1,Loyal core,FALSE
+2399,2,Deal-savvy fresh shoppers,FALSE
+24,2,Deal-savvy fresh shoppers,FALSE
+240,4,Occasional drugstore-run shoppers,FALSE
+2400,1,Loyal core,FALSE
+2401,2,Deal-savvy fresh shoppers,FALSE
+2402,1,Loyal core,FALSE
+2403,4,Occasional drugstore-run shoppers,FALSE
+2404,3,Fuel & store-brand stop-ins,FALSE
+2405,1,Loyal core,FALSE
+2406,1,Loyal core,FALSE
+2407,1,Loyal core,FALSE
+2408,2,Deal-savvy fresh shoppers,FALSE
+2409,2,Deal-savvy fresh shoppers,FALSE
+241,2,Deal-savvy fresh shoppers,FALSE
+2410,1,Loyal core,FALSE
+2411,1,Loyal core,FALSE
+2412,1,Loyal core,FALSE
+2413,2,Deal-savvy fresh shoppers,FALSE
+2414,2,Deal-savvy fresh shoppers,FALSE
+2415,2,Deal-savvy fresh shoppers,FALSE
+2416,1,Loyal core,FALSE
+2417,2,Deal-savvy fresh shoppers,FALSE
+2418,1,Loyal core,FALSE
+2419,2,Deal-savvy fresh shoppers,FALSE
+242,1,Loyal core,FALSE
+2420,1,Loyal core,FALSE
+2421,1,Loyal core,FALSE
+2422,4,Occasional drugstore-run shoppers,FALSE
+2423,1,Loyal core,FALSE
+2424,1,Loyal core,FALSE
+2425,1,High-value drifting,TRUE
+2426,1,Loyal core,FALSE
+2427,1,Loyal core,FALSE
+2428,3,Fuel & store-brand stop-ins,FALSE
+2429,2,Deal-savvy fresh shoppers,FALSE
+243,1,Loyal core,FALSE
+2430,2,Deal-savvy fresh shoppers,FALSE
+2431,4,Occasional drugstore-run shoppers,FALSE
+2432,1,Loyal core,FALSE
+2433,4,Occasional drugstore-run shoppers,FALSE
+2434,2,Deal-savvy fresh shoppers,FALSE
+2435,1,Loyal core,FALSE
+2436,4,Occasional drugstore-run shoppers,FALSE
+2437,1,Loyal core,FALSE
+2438,1,Loyal core,FALSE
+2439,2,Deal-savvy fresh shoppers,FALSE
+244,2,Deal-savvy fresh shoppers,FALSE
+2440,2,Deal-savvy fresh shoppers,FALSE
+2441,2,Deal-savvy fresh shoppers,FALSE
+2442,2,Deal-savvy fresh shoppers,FALSE
+2443,2,High-value drifting,TRUE
+2445,1,Loyal core,FALSE
+2446,1,Loyal core,FALSE
+2447,1,Loyal core,FALSE
+2448,1,Loyal core,FALSE
+2449,1,Loyal core,FALSE
+245,2,Deal-savvy fresh shoppers,FALSE
+2450,2,Deal-savvy fresh shoppers,FALSE
+2451,1,Loyal core,FALSE
+2452,1,High-value drifting,TRUE
+2453,1,Loyal core,FALSE
+2454,3,Fuel & store-brand stop-ins,FALSE
+2455,1,Loyal core,FALSE
+2456,2,Deal-savvy fresh shoppers,FALSE
+2457,2,Deal-savvy fresh shoppers,FALSE
+2458,4,Occasional drugstore-run shoppers,FALSE
+2459,1,Loyal core,FALSE
+246,2,Deal-savvy fresh shoppers,FALSE
+2460,4,Occasional drugstore-run shoppers,FALSE
+2461,2,Deal-savvy fresh shoppers,FALSE
+2462,1,Loyal core,FALSE
+2463,3,Fuel & store-brand stop-ins,FALSE
+2464,2,Deal-savvy fresh shoppers,FALSE
+2465,2,Deal-savvy fresh shoppers,FALSE
+2466,1,Loyal core,FALSE
+2467,1,Loyal core,FALSE
+2468,1,Loyal core,FALSE
+2469,4,Occasional drugstore-run shoppers,FALSE
+247,2,Deal-savvy fresh shoppers,FALSE
+2470,2,Deal-savvy fresh shoppers,FALSE
+2471,4,Occasional drugstore-run shoppers,FALSE
+2472,2,Deal-savvy fresh shoppers,FALSE
+2473,2,Deal-savvy fresh shoppers,FALSE
+2474,2,Deal-savvy fresh shoppers,FALSE
+2475,1,Loyal core,FALSE
+2476,3,Fuel & store-brand stop-ins,FALSE
+2477,2,Deal-savvy fresh shoppers,FALSE
+2478,1,Loyal core,FALSE
+2479,1,Loyal core,FALSE
+248,1,Loyal core,FALSE
+2480,1,Loyal core,FALSE
+2481,1,Loyal core,FALSE
+2482,1,Loyal core,FALSE
+2483,2,Deal-savvy fresh shoppers,FALSE
+2484,1,Loyal core,FALSE
+2485,1,Loyal core,FALSE
+2486,1,Loyal core,FALSE
+2487,2,Deal-savvy fresh shoppers,FALSE
+2488,1,Loyal core,FALSE
+2489,1,Loyal core,FALSE
+249,1,Loyal core,FALSE
+2490,2,Deal-savvy fresh shoppers,FALSE
+2491,2,Deal-savvy fresh shoppers,FALSE
+2492,1,Loyal core,FALSE
+2493,1,High-value drifting,TRUE
+2494,2,High-value drifting,TRUE
+2495,2,Deal-savvy fresh shoppers,FALSE
+2496,1,Loyal core,FALSE
+2497,1,Loyal core,FALSE
+2498,1,Loyal core,FALSE
+2499,1,Loyal core,FALSE
+25,1,Loyal core,FALSE
+250,1,Loyal core,FALSE
+2500,1,Loyal core,FALSE
+251,1,Loyal core,FALSE
+252,4,Occasional drugstore-run shoppers,FALSE
+253,1,Loyal core,FALSE
+254,4,Occasional drugstore-run shoppers,FALSE
+255,2,Deal-savvy fresh shoppers,FALSE
+256,1,Loyal core,FALSE
+257,2,Deal-savvy fresh shoppers,FALSE
+258,1,Loyal core,FALSE
+259,4,Occasional drugstore-run shoppers,FALSE
+26,1,Loyal core,FALSE
+260,2,Deal-savvy fresh shoppers,FALSE
+261,3,Fuel & store-brand stop-ins,FALSE
+262,1,High-value drifting,TRUE
+263,1,Loyal core,FALSE
+264,1,Loyal core,FALSE
+265,1,High-value drifting,TRUE
+266,1,Loyal core,FALSE
+267,4,Occasional drugstore-run shoppers,FALSE
+268,2,Deal-savvy fresh shoppers,FALSE
+269,4,Occasional drugstore-run shoppers,FALSE
+27,1,Loyal core,FALSE
+270,4,Occasional drugstore-run shoppers,FALSE
+271,4,Occasional drugstore-run shoppers,FALSE
+272,3,Fuel & store-brand stop-ins,FALSE
+273,1,Loyal core,FALSE
+274,2,Deal-savvy fresh shoppers,FALSE
+275,1,Loyal core,FALSE
+276,1,High-value drifting,TRUE
+277,2,Deal-savvy fresh shoppers,FALSE
+278,1,Loyal core,FALSE
+279,2,High-value drifting,TRUE
+28,1,Loyal core,FALSE
+280,2,Deal-savvy fresh shoppers,FALSE
+281,2,Deal-savvy fresh shoppers,FALSE
+282,1,High-value drifting,TRUE
+283,1,Loyal core,FALSE
+284,4,Occasional drugstore-run shoppers,FALSE
+285,1,Loyal core,FALSE
+286,2,Deal-savvy fresh shoppers,FALSE
+287,1,Loyal core,FALSE
+288,1,Loyal core,FALSE
+289,1,Loyal core,FALSE
+29,4,Occasional drugstore-run shoppers,FALSE
+290,1,Loyal core,FALSE
+291,1,Loyal core,FALSE
+292,4,Occasional drugstore-run shoppers,FALSE
+293,1,Loyal core,FALSE
+294,1,Loyal core,FALSE
+295,2,Deal-savvy fresh shoppers,FALSE
+296,3,Fuel & store-brand stop-ins,FALSE
+297,1,Loyal core,FALSE
+298,4,Occasional drugstore-run shoppers,FALSE
+299,4,Occasional drugstore-run shoppers,FALSE
+3,2,High-value drifting,TRUE
+30,3,Fuel & store-brand stop-ins,FALSE
+300,1,Loyal core,FALSE
+301,1,Loyal core,FALSE
+302,4,Occasional drugstore-run shoppers,FALSE
+303,1,Loyal core,FALSE
+304,1,Loyal core,FALSE
+305,1,Loyal core,FALSE
+306,1,Loyal core,FALSE
+307,1,Loyal core,FALSE
+308,4,Occasional drugstore-run shoppers,FALSE
+309,2,Deal-savvy fresh shoppers,FALSE
+31,1,Loyal core,FALSE
+310,4,Occasional drugstore-run shoppers,FALSE
+311,1,Loyal core,FALSE
+312,4,Occasional drugstore-run shoppers,FALSE
+314,1,Loyal core,FALSE
+315,2,Deal-savvy fresh shoppers,FALSE
+316,3,Fuel & store-brand stop-ins,FALSE
+317,1,Loyal core,FALSE
+318,1,Loyal core,FALSE
+319,1,Loyal core,FALSE
+32,1,Loyal core,FALSE
+320,2,Deal-savvy fresh shoppers,FALSE
+321,1,Loyal core,FALSE
+322,2,Deal-savvy fresh shoppers,FALSE
+323,4,Occasional drugstore-run shoppers,FALSE
+324,1,Loyal core,FALSE
+325,1,Loyal core,FALSE
+326,4,Occasional drugstore-run shoppers,FALSE
+327,2,Deal-savvy fresh shoppers,FALSE
+328,1,Loyal core,FALSE
+329,1,Loyal core,FALSE
+33,2,Deal-savvy fresh shoppers,FALSE
+330,1,Loyal core,FALSE
+331,1,Loyal core,FALSE
+332,1,Loyal core,FALSE
+333,2,Deal-savvy fresh shoppers,FALSE
+334,1,Loyal core,FALSE
+335,1,High-value drifting,TRUE
+336,1,Loyal core,FALSE
+337,2,Deal-savvy fresh shoppers,FALSE
+338,2,Deal-savvy fresh shoppers,FALSE
+339,2,Deal-savvy fresh shoppers,FALSE
+34,3,Fuel & store-brand stop-ins,FALSE
+340,2,Deal-savvy fresh shoppers,FALSE
+341,2,Deal-savvy fresh shoppers,FALSE
+342,2,Deal-savvy fresh shoppers,FALSE
+343,1,Loyal core,FALSE
+344,2,Deal-savvy fresh shoppers,FALSE
+345,1,Loyal core,FALSE
+346,1,Loyal core,FALSE
+347,2,Deal-savvy fresh shoppers,FALSE
+348,2,Deal-savvy fresh shoppers,FALSE
+349,4,Occasional drugstore-run shoppers,FALSE
+35,2,Deal-savvy fresh shoppers,FALSE
+350,3,Fuel & store-brand stop-ins,FALSE
+351,1,Loyal core,FALSE
+353,1,Loyal core,FALSE
+354,1,Loyal core,FALSE
+355,2,Deal-savvy fresh shoppers,FALSE
+356,1,Loyal core,FALSE
+357,2,Deal-savvy fresh shoppers,FALSE
+358,1,Loyal core,FALSE
+36,1,Loyal core,FALSE
+360,2,Deal-savvy fresh shoppers,FALSE
+361,1,Loyal core,FALSE
+362,1,Loyal core,FALSE
+363,2,Deal-savvy fresh shoppers,FALSE
+364,2,Deal-savvy fresh shoppers,FALSE
+365,1,Loyal core,FALSE
+366,2,Deal-savvy fresh shoppers,FALSE
+367,1,Loyal core,FALSE
+368,4,Occasional drugstore-run shoppers,FALSE
+369,2,Deal-savvy fresh shoppers,FALSE
+37,1,High-value drifting,TRUE
+370,1,Loyal core,FALSE
+371,1,Loyal core,FALSE
+372,4,Occasional drugstore-run shoppers,FALSE
+373,2,Deal-savvy fresh shoppers,FALSE
+374,1,High-value drifting,TRUE
+375,2,Deal-savvy fresh shoppers,FALSE
+376,1,Loyal core,FALSE
+377,1,Loyal core,FALSE
+378,1,Loyal core,FALSE
+38,4,Occasional drugstore-run shoppers,FALSE
+380,1,Loyal core,FALSE
+381,1,Loyal core,FALSE
+382,2,Deal-savvy fresh shoppers,FALSE
+383,1,Loyal core,FALSE
+384,1,Loyal core,FALSE
+385,1,Loyal core,FALSE
+386,1,Loyal core,FALSE
+387,1,Loyal core,FALSE
+388,2,Deal-savvy fresh shoppers,FALSE
+389,1,Loyal core,FALSE
+39,1,Loyal core,FALSE
+390,1,Loyal core,FALSE
+391,1,Loyal core,FALSE
+392,1,Loyal core,FALSE
+393,1,Loyal core,FALSE
+394,1,High-value drifting,TRUE
+395,2,Deal-savvy fresh shoppers,FALSE
+396,1,Loyal core,FALSE
+397,1,Loyal core,FALSE
+398,1,Loyal core,FALSE
+399,4,Occasional drugstore-run shoppers,FALSE
+4,4,Occasional drugstore-run shoppers,FALSE
+40,1,Loyal core,FALSE
+400,1,Loyal core,FALSE
+401,1,Loyal core,FALSE
+402,1,High-value drifting,TRUE
+403,2,Deal-savvy fresh shoppers,FALSE
+404,1,Loyal core,FALSE
+405,3,Fuel & store-brand stop-ins,FALSE
+406,2,Deal-savvy fresh shoppers,FALSE
+407,2,Deal-savvy fresh shoppers,FALSE
+408,1,High-value drifting,TRUE
+409,1,Loyal core,FALSE
+41,2,Deal-savvy fresh shoppers,FALSE
+410,2,Deal-savvy fresh shoppers,FALSE
+411,1,High-value drifting,TRUE
+412,1,Loyal core,FALSE
+413,1,Loyal core,FALSE
+414,1,Loyal core,FALSE
+415,4,Occasional drugstore-run shoppers,FALSE
+416,2,Deal-savvy fresh shoppers,FALSE
+417,1,Loyal core,FALSE
+418,1,Loyal core,FALSE
+419,2,Deal-savvy fresh shoppers,FALSE
+42,2,Deal-savvy fresh shoppers,FALSE
+420,1,Loyal core,FALSE
+421,1,Loyal core,FALSE
+422,2,Deal-savvy fresh shoppers,FALSE
+423,2,Deal-savvy fresh shoppers,FALSE
+424,4,Occasional drugstore-run shoppers,FALSE
+425,1,Loyal core,FALSE
+426,1,Loyal core,FALSE
+427,4,Occasional drugstore-run shoppers,FALSE
+428,1,Loyal core,FALSE
+429,2,Deal-savvy fresh shoppers,FALSE
+43,4,Occasional drugstore-run shoppers,FALSE
+430,2,Deal-savvy fresh shoppers,FALSE
+431,2,Deal-savvy fresh shoppers,FALSE
+432,1,Loyal core,FALSE
+433,4,Occasional drugstore-run shoppers,FALSE
+434,1,Loyal core,FALSE
+435,2,Deal-savvy fresh shoppers,FALSE
+436,2,Deal-savvy fresh shoppers,FALSE
+437,1,High-value drifting,TRUE
+438,1,Loyal core,FALSE
+439,4,Occasional drugstore-run shoppers,FALSE
+44,2,Deal-savvy fresh shoppers,FALSE
+440,4,Occasional drugstore-run shoppers,FALSE
+441,1,Loyal core,FALSE
+442,1,Loyal core,FALSE
+443,1,Loyal core,FALSE
+444,2,Deal-savvy fresh shoppers,FALSE
+445,1,Loyal core,FALSE
+446,4,Occasional drugstore-run shoppers,FALSE
+447,4,Occasional drugstore-run shoppers,FALSE
+448,4,Occasional drugstore-run shoppers,FALSE
+449,2,Deal-savvy fresh shoppers,FALSE
+45,4,Occasional drugstore-run shoppers,FALSE
+450,1,Loyal core,FALSE
+451,1,Loyal core,FALSE
+452,2,Deal-savvy fresh shoppers,FALSE
+453,2,Deal-savvy fresh shoppers,FALSE
+454,1,Loyal core,FALSE
+455,4,Occasional drugstore-run shoppers,FALSE
+456,1,Loyal core,FALSE
+457,2,Deal-savvy fresh shoppers,FALSE
+458,1,Loyal core,FALSE
+459,4,Occasional drugstore-run shoppers,FALSE
+46,1,Loyal core,FALSE
+460,3,Fuel & store-brand stop-ins,FALSE
+461,3,Fuel & store-brand stop-ins,FALSE
+462,2,Deal-savvy fresh shoppers,FALSE
+463,1,Loyal core,FALSE
+464,1,Loyal core,FALSE
+465,4,Occasional drugstore-run shoppers,FALSE
+466,2,Deal-savvy fresh shoppers,FALSE
+467,1,Loyal core,FALSE
+468,1,Loyal core,FALSE
+469,1,Loyal core,FALSE
+47,1,Loyal core,FALSE
+470,1,Loyal core,FALSE
+471,2,Deal-savvy fresh shoppers,FALSE
+472,1,Loyal core,FALSE
+473,1,Loyal core,FALSE
+474,2,Deal-savvy fresh shoppers,FALSE
+475,2,Deal-savvy fresh shoppers,FALSE
+476,2,Deal-savvy fresh shoppers,FALSE
+477,3,Fuel & store-brand stop-ins,FALSE
+478,2,Deal-savvy fresh shoppers,FALSE
+479,1,Loyal core,FALSE
+48,1,Loyal core,FALSE
+480,2,Deal-savvy fresh shoppers,FALSE
+481,2,Deal-savvy fresh shoppers,FALSE
+482,2,Deal-savvy fresh shoppers,FALSE
+483,1,Loyal core,FALSE
+484,1,Loyal core,FALSE
+485,1,Loyal core,FALSE
+486,2,Deal-savvy fresh shoppers,FALSE
+487,4,Occasional drugstore-run shoppers,FALSE
+488,2,Deal-savvy fresh shoppers,FALSE
+489,1,Loyal core,FALSE
+49,1,Loyal core,FALSE
+490,1,High-value drifting,TRUE
+491,1,Loyal core,FALSE
+492,1,Loyal core,FALSE
+493,1,Loyal core,FALSE
+495,1,Loyal core,FALSE
+497,2,Deal-savvy fresh shoppers,FALSE
+498,1,Loyal core,FALSE
+499,4,Occasional drugstore-run shoppers,FALSE
+5,4,Occasional drugstore-run shoppers,FALSE
+50,4,Occasional drugstore-run shoppers,FALSE
+500,4,Occasional drugstore-run shoppers,FALSE
+501,2,Deal-savvy fresh shoppers,FALSE
+502,2,High-value drifting,TRUE
+503,1,Loyal core,FALSE
+504,2,Deal-savvy fresh shoppers,FALSE
+505,2,Deal-savvy fresh shoppers,FALSE
+506,1,Loyal core,FALSE
+507,2,Deal-savvy fresh shoppers,FALSE
+508,2,Deal-savvy fresh shoppers,FALSE
+509,2,Deal-savvy fresh shoppers,FALSE
+51,1,Loyal core,FALSE
+510,1,Loyal core,FALSE
+511,1,Loyal core,FALSE
+513,1,Loyal core,FALSE
+514,2,Deal-savvy fresh shoppers,FALSE
+515,1,High-value drifting,TRUE
+516,4,Occasional drugstore-run shoppers,FALSE
+517,1,Loyal core,FALSE
+518,1,Loyal core,FALSE
+519,2,Deal-savvy fresh shoppers,FALSE
+52,1,Loyal core,FALSE
+520,2,Deal-savvy fresh shoppers,FALSE
+521,2,Deal-savvy fresh shoppers,FALSE
+522,2,Deal-savvy fresh shoppers,FALSE
+523,1,Loyal core,FALSE
+524,2,Deal-savvy fresh shoppers,FALSE
+525,4,Occasional drugstore-run shoppers,FALSE
+526,1,Loyal core,FALSE
+527,1,Loyal core,FALSE
+528,4,Occasional drugstore-run shoppers,FALSE
+529,2,Deal-savvy fresh shoppers,FALSE
+53,2,Deal-savvy fresh shoppers,FALSE
+530,4,Occasional drugstore-run shoppers,FALSE
+531,2,Deal-savvy fresh shoppers,FALSE
+532,4,Occasional drugstore-run shoppers,FALSE
+533,1,High-value drifting,TRUE
+534,3,Fuel & store-brand stop-ins,FALSE
+535,2,Deal-savvy fresh shoppers,FALSE
+536,2,Deal-savvy fresh shoppers,FALSE
+537,4,Occasional drugstore-run shoppers,FALSE
+538,1,Loyal core,FALSE
+539,3,Fuel & store-brand stop-ins,FALSE
+54,4,Occasional drugstore-run shoppers,FALSE
+540,1,Loyal core,FALSE
+541,2,Deal-savvy fresh shoppers,FALSE
+542,1,Loyal core,FALSE
+543,1,Loyal core,FALSE
+544,1,High-value drifting,TRUE
+545,1,Loyal core,FALSE
+546,1,Loyal core,FALSE
+547,2,Deal-savvy fresh shoppers,FALSE
+548,1,Loyal core,FALSE
+549,2,Deal-savvy fresh shoppers,FALSE
+55,4,Occasional drugstore-run shoppers,FALSE
+550,2,Deal-savvy fresh shoppers,FALSE
+551,2,Deal-savvy fresh shoppers,FALSE
+552,2,Deal-savvy fresh shoppers,FALSE
+553,1,Loyal core,FALSE
+554,4,Occasional drugstore-run shoppers,FALSE
+555,4,Occasional drugstore-run shoppers,FALSE
+556,4,Occasional drugstore-run shoppers,FALSE
+557,4,Occasional drugstore-run shoppers,FALSE
+558,1,Loyal core,FALSE
+559,2,Deal-savvy fresh shoppers,FALSE
+56,1,Loyal core,FALSE
+560,1,Loyal core,FALSE
+561,2,Deal-savvy fresh shoppers,FALSE
+562,1,Loyal core,FALSE
+563,1,High-value drifting,TRUE
+564,4,Occasional drugstore-run shoppers,FALSE
+565,2,Deal-savvy fresh shoppers,FALSE
+566,2,Deal-savvy fresh shoppers,FALSE
+567,1,Loyal core,FALSE
+568,1,Loyal core,FALSE
+569,1,Loyal core,FALSE
+57,4,Occasional drugstore-run shoppers,FALSE
+570,2,Deal-savvy fresh shoppers,FALSE
+571,4,Occasional drugstore-run shoppers,FALSE
+572,4,Occasional drugstore-run shoppers,FALSE
+573,1,Loyal core,FALSE
+574,1,Loyal core,FALSE
+575,1,Loyal core,FALSE
+576,1,High-value drifting,TRUE
+577,1,High-value drifting,TRUE
+578,1,Loyal core,FALSE
+579,2,Deal-savvy fresh shoppers,FALSE
+58,1,Loyal core,FALSE
+580,4,Occasional drugstore-run shoppers,FALSE
+581,1,Loyal core,FALSE
+582,1,Loyal core,FALSE
+583,4,Occasional drugstore-run shoppers,FALSE
+584,3,Fuel & store-brand stop-ins,FALSE
+585,2,Deal-savvy fresh shoppers,FALSE
+586,1,Loyal core,FALSE
+587,3,Fuel & store-brand stop-ins,FALSE
+588,1,Loyal core,FALSE
+589,2,Deal-savvy fresh shoppers,FALSE
+59,2,Deal-savvy fresh shoppers,FALSE
+590,2,Deal-savvy fresh shoppers,FALSE
+591,1,Loyal core,FALSE
+592,2,Deal-savvy fresh shoppers,FALSE
+593,1,Loyal core,FALSE
+594,2,High-value drifting,TRUE
+595,1,High-value drifting,TRUE
+596,2,Deal-savvy fresh shoppers,FALSE
+597,1,High-value drifting,TRUE
+598,1,Loyal core,FALSE
+599,2,Deal-savvy fresh shoppers,FALSE
+6,1,Loyal core,FALSE
+600,1,Loyal core,FALSE
+601,1,Loyal core,FALSE
+602,1,Loyal core,FALSE
+603,3,Fuel & store-brand stop-ins,FALSE
+604,1,Loyal core,FALSE
+605,1,Loyal core,FALSE
+606,1,Loyal core,FALSE
+607,2,Deal-savvy fresh shoppers,FALSE
+608,1,Loyal core,FALSE
+609,1,Loyal core,FALSE
+61,4,Occasional drugstore-run shoppers,FALSE
+610,2,Deal-savvy fresh shoppers,FALSE
+611,1,Loyal core,FALSE
+612,1,Loyal core,FALSE
+613,2,Deal-savvy fresh shoppers,FALSE
+614,1,Loyal core,FALSE
+615,3,Fuel & store-brand stop-ins,FALSE
+617,2,Deal-savvy fresh shoppers,FALSE
+618,1,Loyal core,FALSE
+619,4,Occasional drugstore-run shoppers,FALSE
+62,2,Deal-savvy fresh shoppers,FALSE
+620,2,Deal-savvy fresh shoppers,FALSE
+621,1,Loyal core,FALSE
+622,1,Loyal core,FALSE
+623,1,High-value drifting,TRUE
+624,1,Loyal core,FALSE
+625,2,Deal-savvy fresh shoppers,FALSE
+626,2,Deal-savvy fresh shoppers,FALSE
+627,1,Loyal core,FALSE
+628,4,Occasional drugstore-run shoppers,FALSE
+629,4,Occasional drugstore-run shoppers,FALSE
+63,4,Occasional drugstore-run shoppers,FALSE
+630,1,Loyal core,FALSE
+631,1,Loyal core,FALSE
+632,1,Loyal core,FALSE
+633,1,High-value drifting,TRUE
+634,4,High-value drifting,TRUE
+635,4,Occasional drugstore-run shoppers,FALSE
+636,1,Loyal core,FALSE
+637,1,High-value drifting,TRUE
+638,1,Loyal core,FALSE
+639,2,Deal-savvy fresh shoppers,FALSE
+64,1,Loyal core,FALSE
+640,2,Deal-savvy fresh shoppers,FALSE
+641,1,Loyal core,FALSE
+642,1,High-value drifting,TRUE
+643,2,Deal-savvy fresh shoppers,FALSE
+644,1,Loyal core,FALSE
+645,2,Deal-savvy fresh shoppers,FALSE
+646,2,Deal-savvy fresh shoppers,FALSE
+647,1,Loyal core,FALSE
+648,2,Deal-savvy fresh shoppers,FALSE
+649,2,Deal-savvy fresh shoppers,FALSE
+65,4,Occasional drugstore-run shoppers,FALSE
+650,2,Deal-savvy fresh shoppers,FALSE
+651,2,Deal-savvy fresh shoppers,FALSE
+652,4,Occasional drugstore-run shoppers,FALSE
+653,1,Loyal core,FALSE
+654,1,Loyal core,FALSE
+655,2,Deal-savvy fresh shoppers,FALSE
+656,1,Loyal core,FALSE
+657,2,Deal-savvy fresh shoppers,FALSE
+658,2,Deal-savvy fresh shoppers,FALSE
+659,2,Deal-savvy fresh shoppers,FALSE
+66,4,Occasional drugstore-run shoppers,FALSE
+660,1,Loyal core,FALSE
+661,1,Loyal core,FALSE
+662,2,Deal-savvy fresh shoppers,FALSE
+663,1,High-value drifting,TRUE
+664,2,Deal-savvy fresh shoppers,FALSE
+665,4,Occasional drugstore-run shoppers,FALSE
+666,2,Deal-savvy fresh shoppers,FALSE
+667,2,Deal-savvy fresh shoppers,FALSE
+668,2,Deal-savvy fresh shoppers,FALSE
+669,1,Loyal core,FALSE
+67,1,Loyal core,FALSE
+670,1,Loyal core,FALSE
+671,1,Loyal core,FALSE
+672,2,Deal-savvy fresh shoppers,FALSE
+673,2,Deal-savvy fresh shoppers,FALSE
+674,1,Loyal core,FALSE
+675,1,Loyal core,FALSE
+676,1,Loyal core,FALSE
+677,2,Deal-savvy fresh shoppers,FALSE
+678,3,Fuel & store-brand stop-ins,FALSE
+679,1,Loyal core,FALSE
+68,1,Loyal core,FALSE
+680,1,Loyal core,FALSE
+681,1,Loyal core,FALSE
+682,1,Loyal core,FALSE
+683,2,Deal-savvy fresh shoppers,FALSE
+684,1,High-value drifting,TRUE
+685,1,Loyal core,FALSE
+686,4,Occasional drugstore-run shoppers,FALSE
+687,1,Loyal core,FALSE
+688,1,High-value drifting,TRUE
+689,4,Occasional drugstore-run shoppers,FALSE
+69,1,Loyal core,FALSE
+690,1,Loyal core,FALSE
+691,2,High-value drifting,TRUE
+692,1,Loyal core,FALSE
+693,1,Loyal core,FALSE
+694,4,Occasional drugstore-run shoppers,FALSE
+695,1,Loyal core,FALSE
+696,1,Loyal core,FALSE
+697,1,High-value drifting,TRUE
+698,2,Deal-savvy fresh shoppers,FALSE
+699,1,Loyal core,FALSE
+7,1,Loyal core,FALSE
+70,4,Occasional drugstore-run shoppers,FALSE
+700,2,High-value drifting,TRUE
+701,1,Loyal core,FALSE
+702,1,Loyal core,FALSE
+703,1,Loyal core,FALSE
+704,3,Fuel & store-brand stop-ins,FALSE
+705,4,Occasional drugstore-run shoppers,FALSE
+706,1,Loyal core,FALSE
+707,1,Loyal core,FALSE
+708,1,Loyal core,FALSE
+709,1,High-value drifting,TRUE
+71,1,Loyal core,FALSE
+710,1,Loyal core,FALSE
+711,4,Occasional drugstore-run shoppers,FALSE
+712,1,Loyal core,FALSE
+713,4,Occasional drugstore-run shoppers,FALSE
+714,1,Loyal core,FALSE
+715,1,Loyal core,FALSE
+716,2,Deal-savvy fresh shoppers,FALSE
+717,3,Fuel & store-brand stop-ins,FALSE
+718,1,Loyal core,FALSE
+719,2,Deal-savvy fresh shoppers,FALSE
+72,1,Loyal core,FALSE
+720,4,Occasional drugstore-run shoppers,FALSE
+721,4,Occasional drugstore-run shoppers,FALSE
+722,1,Loyal core,FALSE
+723,2,Deal-savvy fresh shoppers,FALSE
+724,4,Occasional drugstore-run shoppers,FALSE
+725,1,Loyal core,FALSE
+726,1,High-value drifting,TRUE
+727,1,Loyal core,FALSE
+728,1,High-value drifting,TRUE
+729,2,Deal-savvy fresh shoppers,FALSE
+73,1,High-value drifting,TRUE
+730,4,Occasional drugstore-run shoppers,FALSE
+731,1,High-value drifting,TRUE
+732,1,Loyal core,FALSE
+733,1,Loyal core,FALSE
+734,2,Deal-savvy fresh shoppers,FALSE
+735,4,Occasional drugstore-run shoppers,FALSE
+736,4,Occasional drugstore-run shoppers,FALSE
+737,2,Deal-savvy fresh shoppers,FALSE
+738,2,Deal-savvy fresh shoppers,FALSE
+739,4,Occasional drugstore-run shoppers,FALSE
+74,2,High-value drifting,TRUE
+740,1,Loyal core,FALSE
+741,1,Loyal core,FALSE
+742,1,Loyal core,FALSE
+743,1,Loyal core,FALSE
+744,1,Loyal core,FALSE
+745,1,Loyal core,FALSE
+746,3,Fuel & store-brand stop-ins,FALSE
+747,2,Deal-savvy fresh shoppers,FALSE
+748,1,Loyal core,FALSE
+749,1,Loyal core,FALSE
+75,3,Fuel & store-brand stop-ins,FALSE
+750,4,Occasional drugstore-run shoppers,FALSE
+751,2,Deal-savvy fresh shoppers,FALSE
+752,1,High-value drifting,TRUE
+753,2,Deal-savvy fresh shoppers,FALSE
+754,2,Deal-savvy fresh shoppers,FALSE
+755,3,Fuel & store-brand stop-ins,FALSE
+756,2,Deal-savvy fresh shoppers,FALSE
+757,1,Loyal core,FALSE
+758,3,Fuel & store-brand stop-ins,FALSE
+759,4,Occasional drugstore-run shoppers,FALSE
+76,2,Deal-savvy fresh shoppers,FALSE
+760,2,Deal-savvy fresh shoppers,FALSE
+761,1,Loyal core,FALSE
+762,1,Loyal core,FALSE
+763,2,High-value drifting,TRUE
+764,1,Loyal core,FALSE
+765,1,Loyal core,FALSE
+766,1,Loyal core,FALSE
+767,2,Deal-savvy fresh shoppers,FALSE
+768,1,Loyal core,FALSE
+769,1,Loyal core,FALSE
+77,1,Loyal core,FALSE
+770,1,Loyal core,FALSE
+771,1,Loyal core,FALSE
+772,3,Fuel & store-brand stop-ins,FALSE
+773,4,Occasional drugstore-run shoppers,FALSE
+774,2,Deal-savvy fresh shoppers,FALSE
+775,2,Deal-savvy fresh shoppers,FALSE
+776,1,Loyal core,FALSE
+777,1,Loyal core,FALSE
+778,2,Deal-savvy fresh shoppers,FALSE
+779,1,Loyal core,FALSE
+78,1,Loyal core,FALSE
+780,2,Deal-savvy fresh shoppers,FALSE
+781,2,Deal-savvy fresh shoppers,FALSE
+782,1,Loyal core,FALSE
+783,4,Occasional drugstore-run shoppers,FALSE
+784,1,Loyal core,FALSE
+785,2,Deal-savvy fresh shoppers,FALSE
+786,1,Loyal core,FALSE
+787,4,Occasional drugstore-run shoppers,FALSE
+788,1,Loyal core,FALSE
+789,4,Occasional drugstore-run shoppers,FALSE
+79,1,Loyal core,FALSE
+790,1,Loyal core,FALSE
+791,2,Deal-savvy fresh shoppers,FALSE
+792,2,Deal-savvy fresh shoppers,FALSE
+793,2,Deal-savvy fresh shoppers,FALSE
+794,1,Loyal core,FALSE
+795,2,Deal-savvy fresh shoppers,FALSE
+796,2,Deal-savvy fresh shoppers,FALSE
+797,1,Loyal core,FALSE
+798,1,Loyal core,FALSE
+799,1,High-value drifting,TRUE
+8,1,Loyal core,FALSE
+80,1,Loyal core,FALSE
+800,1,Loyal core,FALSE
+801,2,Deal-savvy fresh shoppers,FALSE
+802,2,Deal-savvy fresh shoppers,FALSE
+803,1,Loyal core,FALSE
+804,1,Loyal core,FALSE
+805,1,Loyal core,FALSE
+806,1,Loyal core,FALSE
+807,1,Loyal core,FALSE
+808,1,High-value drifting,TRUE
+809,2,Deal-savvy fresh shoppers,FALSE
+81,1,High-value drifting,TRUE
+810,2,Deal-savvy fresh shoppers,FALSE
+811,2,Deal-savvy fresh shoppers,FALSE
+812,2,Deal-savvy fresh shoppers,FALSE
+813,2,Deal-savvy fresh shoppers,FALSE
+815,2,Deal-savvy fresh shoppers,FALSE
+816,1,Loyal core,FALSE
+817,1,Loyal core,FALSE
+818,3,Fuel & store-brand stop-ins,FALSE
+819,2,Deal-savvy fresh shoppers,FALSE
+82,2,Deal-savvy fresh shoppers,FALSE
+820,1,Loyal core,FALSE
+821,4,Occasional drugstore-run shoppers,FALSE
+822,2,Deal-savvy fresh shoppers,FALSE
+823,1,Loyal core,FALSE
+824,2,Deal-savvy fresh shoppers,FALSE
+825,1,Loyal core,FALSE
+826,4,Occasional drugstore-run shoppers,FALSE
+827,2,Deal-savvy fresh shoppers,FALSE
+828,2,Deal-savvy fresh shoppers,FALSE
+829,2,Deal-savvy fresh shoppers,FALSE
+83,4,Occasional drugstore-run shoppers,FALSE
+830,2,Deal-savvy fresh shoppers,FALSE
+831,1,Loyal core,FALSE
+832,4,Occasional drugstore-run shoppers,FALSE
+833,2,Deal-savvy fresh shoppers,FALSE
+834,4,Occasional drugstore-run shoppers,FALSE
+835,4,Occasional drugstore-run shoppers,FALSE
+836,1,Loyal core,FALSE
+837,2,Deal-savvy fresh shoppers,FALSE
+838,2,Deal-savvy fresh shoppers,FALSE
+839,4,Occasional drugstore-run shoppers,FALSE
+84,4,Occasional drugstore-run shoppers,FALSE
+840,1,Loyal core,FALSE
+841,1,Loyal core,FALSE
+842,1,Loyal core,FALSE
+843,1,Loyal core,FALSE
+844,1,Loyal core,FALSE
+845,1,Loyal core,FALSE
+846,2,Deal-savvy fresh shoppers,FALSE
+847,1,Loyal core,FALSE
+848,1,Loyal core,FALSE
+849,1,Loyal core,FALSE
+85,1,High-value drifting,TRUE
+850,2,Deal-savvy fresh shoppers,FALSE
+851,2,Deal-savvy fresh shoppers,FALSE
+852,1,Loyal core,FALSE
+853,1,Loyal core,FALSE
+854,2,Deal-savvy fresh shoppers,FALSE
+855,1,High-value drifting,TRUE
+856,1,Loyal core,FALSE
+857,1,Loyal core,FALSE
+858,4,Occasional drugstore-run shoppers,FALSE
+859,1,Loyal core,FALSE
+86,1,Loyal core,FALSE
+860,2,Deal-savvy fresh shoppers,FALSE
+861,2,Deal-savvy fresh shoppers,FALSE
+862,1,Loyal core,FALSE
+863,1,Loyal core,FALSE
+864,1,Loyal core,FALSE
+865,2,Deal-savvy fresh shoppers,FALSE
+866,1,Loyal core,FALSE
+867,1,Loyal core,FALSE
+868,1,Loyal core,FALSE
+869,2,Deal-savvy fresh shoppers,FALSE
+87,4,Occasional drugstore-run shoppers,FALSE
+870,2,Deal-savvy fresh shoppers,FALSE
+871,1,Loyal core,FALSE
+873,1,Loyal core,FALSE
+874,4,Occasional drugstore-run shoppers,FALSE
+875,2,Deal-savvy fresh shoppers,FALSE
+876,1,Loyal core,FALSE
+877,1,Loyal core,FALSE
+878,1,Loyal core,FALSE
+879,1,Loyal core,FALSE
+88,1,Loyal core,FALSE
+880,2,Deal-savvy fresh shoppers,FALSE
+881,1,Loyal core,FALSE
+882,1,Loyal core,FALSE
+883,1,Loyal core,FALSE
+884,4,Occasional drugstore-run shoppers,FALSE
+885,1,High-value drifting,TRUE
+886,1,Loyal core,FALSE
+887,2,Deal-savvy fresh shoppers,FALSE
+888,1,Loyal core,FALSE
+889,1,Loyal core,FALSE
+89,4,Occasional drugstore-run shoppers,FALSE
+890,2,Deal-savvy fresh shoppers,FALSE
+891,1,Loyal core,FALSE
+892,2,Deal-savvy fresh shoppers,FALSE
+893,1,Loyal core,FALSE
+894,2,Deal-savvy fresh shoppers,FALSE
+895,1,Loyal core,FALSE
+896,1,Loyal core,FALSE
+897,4,Occasional drugstore-run shoppers,FALSE
+898,1,Loyal core,FALSE
+899,4,Occasional drugstore-run shoppers,FALSE
+9,2,Deal-savvy fresh shoppers,FALSE
+90,4,Occasional drugstore-run shoppers,FALSE
+900,1,Loyal core,FALSE
+901,1,Loyal core,FALSE
+902,4,Occasional drugstore-run shoppers,FALSE
+903,1,Loyal core,FALSE
+904,2,Deal-savvy fresh shoppers,FALSE
+905,4,Occasional drugstore-run shoppers,FALSE
+906,1,Loyal core,FALSE
+907,2,Deal-savvy fresh shoppers,FALSE
+908,1,Loyal core,FALSE
+909,1,Loyal core,FALSE
+91,3,Fuel & store-brand stop-ins,FALSE
+910,2,Deal-savvy fresh shoppers,FALSE
+911,1,Loyal core,FALSE
+912,2,Deal-savvy fresh shoppers,FALSE
+913,2,Deal-savvy fresh shoppers,FALSE
+914,1,Loyal core,FALSE
+915,2,Deal-savvy fresh shoppers,FALSE
+916,1,Loyal core,FALSE
+917,2,Deal-savvy fresh shoppers,FALSE
+918,2,Deal-savvy fresh shoppers,FALSE
+919,2,Deal-savvy fresh shoppers,FALSE
+92,2,Deal-savvy fresh shoppers,FALSE
+920,1,Loyal core,FALSE
+921,2,Deal-savvy fresh shoppers,FALSE
+922,1,Loyal core,FALSE
+923,3,Fuel & store-brand stop-ins,FALSE
+924,4,Occasional drugstore-run shoppers,FALSE
+925,2,Deal-savvy fresh shoppers,FALSE
+926,1,Loyal core,FALSE
+927,1,High-value drifting,TRUE
+928,1,Loyal core,FALSE
+929,1,Loyal core,FALSE
+93,1,Loyal core,FALSE
+930,2,Deal-savvy fresh shoppers,FALSE
+931,1,High-value drifting,TRUE
+932,1,Loyal core,FALSE
+933,1,Loyal core,FALSE
+934,1,Loyal core,FALSE
+935,3,Fuel & store-brand stop-ins,FALSE
+936,1,Loyal core,FALSE
+937,2,Deal-savvy fresh shoppers,FALSE
+938,1,Loyal core,FALSE
+939,1,Loyal core,FALSE
+94,2,Deal-savvy fresh shoppers,FALSE
+940,4,Occasional drugstore-run shoppers,FALSE
+941,1,Loyal core,FALSE
+942,1,Loyal core,FALSE
+943,1,Loyal core,FALSE
+944,1,Loyal core,FALSE
+945,2,Deal-savvy fresh shoppers,FALSE
+946,1,Loyal core,FALSE
+947,1,Loyal core,FALSE
+948,2,Deal-savvy fresh shoppers,FALSE
+949,1,Loyal core,FALSE
+95,1,Loyal core,FALSE
+950,1,Loyal core,FALSE
+951,3,Fuel & store-brand stop-ins,FALSE
+952,1,Loyal core,FALSE
+953,2,Deal-savvy fresh shoppers,FALSE
+954,1,Loyal core,FALSE
+955,1,Loyal core,FALSE
+956,1,Loyal core,FALSE
+957,1,Loyal core,FALSE
+958,4,Occasional drugstore-run shoppers,FALSE
+959,3,Fuel & store-brand stop-ins,FALSE
+96,2,Deal-savvy fresh shoppers,FALSE
+960,1,Loyal core,FALSE
+961,1,Loyal core,FALSE
+962,2,Deal-savvy fresh shoppers,FALSE
+963,1,Loyal core,FALSE
+964,2,Deal-savvy fresh shoppers,FALSE
+965,4,High-value drifting,TRUE
+966,4,Occasional drugstore-run shoppers,FALSE
+967,4,Occasional drugstore-run shoppers,FALSE
+968,1,Loyal core,FALSE
+969,2,Deal-savvy fresh shoppers,FALSE
+97,1,Loyal core,FALSE
+970,2,Deal-savvy fresh shoppers,FALSE
+971,1,Loyal core,FALSE
+972,1,Loyal core,FALSE
+973,1,Loyal core,FALSE
+974,2,Deal-savvy fresh shoppers,FALSE
+975,1,Loyal core,FALSE
+976,1,Loyal core,FALSE
+977,1,Loyal core,FALSE
+978,4,Occasional drugstore-run shoppers,FALSE
+979,1,Loyal core,FALSE
+98,1,Loyal core,FALSE
+980,2,Deal-savvy fresh shoppers,FALSE
+981,2,Deal-savvy fresh shoppers,FALSE
+982,1,Loyal core,FALSE
+983,1,Loyal core,FALSE
+984,2,Deal-savvy fresh shoppers,FALSE
+985,1,Loyal core,FALSE
+986,2,Deal-savvy fresh shoppers,FALSE
+987,1,Loyal core,FALSE
+988,1,Loyal core,FALSE
+989,1,High-value drifting,TRUE
+99,1,Loyal core,FALSE
+990,3,Fuel & store-brand stop-ins,FALSE
+991,4,High-value drifting,TRUE
+992,4,Occasional drugstore-run shoppers,FALSE
+993,1,Loyal core,FALSE
+994,4,Occasional drugstore-run shoppers,FALSE
+995,2,Deal-savvy fresh shoppers,FALSE
+996,1,Loyal core,FALSE
+997,1,High-value drifting,TRUE
+998,1,Loyal core,FALSE
+999,1,Loyal core,FALSE
